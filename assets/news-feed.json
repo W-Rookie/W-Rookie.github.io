@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-11-29T01:19:31.574372Z",
+  "generated_at": "2026-11-29T13:27:09.700573Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "KISA 보호나라 침해사고 신고 시스템 일시 중단…이메일로 대체 접수",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209833",
+      "published": "2026-11-29T09:32:11Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "다나와 해킹, 일부 회원 이름·아이디·전화번호 유출 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209832",
+      "published": "2026-11-29T09:25:16Z"
+    },
+    {
+      "source": "boannews",
+      "title": "공공부문 해킹 사고 발생 시 기관장 등 감독자도 징계받는다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147613",
+      "published": "2026-11-29T07:47:26Z"
+    },
+    {
+      "source": "boannews",
+      "title": "클라우드 관리 기능이 침입 통로로... 지엘아이넷 라우터·KVM에 악성코드",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147477",
+      "published": "2026-11-29T04:55:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "순창군립도서관 해킹…개인정보 7,000여 건 유출, ‘회수·삭제’ 검증은 어떻게?",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209831",
+      "published": "2026-11-29T03:51:21Z"
+    },
+    {
+      "source": "boannews",
+      "title": "파악한 사례 모두 시스템 장악으로 끝났다... 스위스, AI 에이전트 해킹 첫 확인",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147550",
+      "published": "2026-11-29T02:30:00Z"
+    },
     {
       "source": "dailysecu",
       "title": "[단독] 어린이 화상영어 나오나우 해킹…해커, 수업 예약 무단 취소하고 잔여 수업 횟수도 변경",
@@ -68,24 +104,6 @@
       "published": "2026-11-28T04:38:27Z"
     },
     {
-      "source": "dailysecu",
-      "title": "네트워크 관리 솔루션 Cacti 제로데이 공개…패치 전 긴급 보안조치 필요",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209819",
-      "published": "2026-11-28T04:36:07Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "글로벌 ERP 기업 SAP 해킹 정황…소스코드 탈취·변조 의혹에 공급망 보안 우려",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209818",
-      "published": "2026-11-28T04:31:06Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "홍콩 공공 예약 플랫폼 해킹…옛 계정 약 9만 개 개인정보 영향권",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209817",
-      "published": "2026-11-28T04:02:25Z"
-    },
-    {
       "source": "boannews",
       "title": "삼성증권 개인정보 유출, 8241명→1만2168명 확대",
       "url": "https://www.boannews.com/news/articleView.html?idxno=147605",
@@ -126,24 +144,6 @@
       "title": "[2026 통합보안 솔루션 & 서비스 리포트] AI 공격 ‘속도전’에 ‘MDR·에이전틱 SOC’로 진화하는 통합보안",
       "url": "https://www.boannews.com/news/articleView.html?idxno=147570",
       "published": "2026-11-27T06:50:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "Sh수협은행 고객 개인정보 54건 유출... 등록급 수납 관리시스템 해킹 원인",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147600",
-      "published": "2026-11-27T06:39:13Z"
-    },
-    {
-      "source": "boannews",
-      "title": "AI 기반 해킹 급증에 유출 사고 2배... 개인정보위, 긴급대응·점검체계 가동",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147601",
-      "published": "2026-11-27T06:37:14Z"
-    },
-    {
-      "source": "boannews",
-      "title": "KISA, ‘2026 정보보호 해외 진출 전략 거점 성과 발표회’ 개최",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147599",
-      "published": "2026-11-27T05:42:49Z"
     },
     {
       "source": "kisa",
