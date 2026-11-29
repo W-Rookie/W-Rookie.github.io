@@ -1,6 +1,48 @@
 {
-  "generated_at": "2026-11-28T16:54:50.444803Z",
+  "generated_at": "2026-11-29T01:19:31.574372Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "[단독] 어린이 화상영어 나오나우 해킹…해커, 수업 예약 무단 취소하고 잔여 수업 횟수도 변경",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209829",
+      "published": "2026-11-28T20:26:14Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 교인 7만 명 규모 평강제일교회 해킹…개인정보·신앙·건강 민감정보까지 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209828",
+      "published": "2026-11-28T20:12:25Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 한국도서관협회 홈페이지 해킹 정황…회원 개인정보 3,283건 유출 추정, CI까지 포함",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209827",
+      "published": "2026-11-28T19:51:22Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 삼프로TV 운영사, 석 달 만에 또 개인정보 유출…무단 접근 보름 뒤 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209826",
+      "published": "2026-11-28T19:37:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[이슈] 행안부, 업무메일 300여 계정 해킹 당해…민원인도 유출 통지 받았나",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209825",
+      "published": "2026-11-28T19:17:01Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "고고엑스 기업 물류 플랫폼서 고객사 담당자 정보 1,000여 건 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209824",
+      "published": "2026-11-28T18:54:54Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "용인 다보스병원 홈페이지 해킹…이용자 개인정보 조회·추출 정황 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209823",
+      "published": "2026-11-28T18:45:19Z"
+    },
     {
       "source": "boannews",
       "title": "[더존비즈온 사태] 11월28일 현황... 서울시공익활동지원센터 유출 가능성",
@@ -42,48 +84,6 @@
       "title": "홍콩 공공 예약 플랫폼 해킹…옛 계정 약 9만 개 개인정보 영향권",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=209817",
       "published": "2026-11-28T04:02:25Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "미 콜로라도주 디지털 신분증 앱 침해…약 10만 명 자료 영향 추산",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209816",
-      "published": "2026-11-28T03:53:47Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "영국 노동연금부 사이버 사고…복지 온라인 서비스 중단, 정기 급여는 정상 지급",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209815",
-      "published": "2026-11-28T03:44:31Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "일본 마넥스증권 해킹…이메일 112만여 건·462명 신분증 이미지 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209814",
-      "published": "2026-11-28T03:34:39Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "다른 사람의 로그인 상태를 가로챌 수 있었다…깃랩, 자체 구축판 보안 패치",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209813",
-      "published": "2026-11-28T02:45:08Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "지운 줄 알았던 고객정보가 위탁사에 남았다…일본 KARTE 해킹 피해 추가 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209811",
-      "published": "2026-11-28T02:35:10Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "인터넷에 열린 방화벽 관리 화면이 공격 통로로…팔로알토네트웍스, PAN-OS 취약점 악용 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209810",
-      "published": "2026-11-28T02:30:05Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "기업 웹사이트 관리하는 어도비 AEM 보안 패치",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209808",
-      "published": "2026-11-28T02:20:46Z"
     },
     {
       "source": "boannews",
