@@ -1,6 +1,84 @@
 {
-  "generated_at": "2026-11-30T08:29:00.787101Z",
+  "generated_at": "2026-12-01T02:11:43.959617Z",
   "articles": [
+    {
+      "source": "boannews",
+      "title": "한국어판까지 갖춘 안드로이드 해킹 도구 발견... AI로 ‘부자’ 골라 공격하는 기능까지",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147654",
+      "published": "2026-12-01T02:00:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "코그(KOG), 내부 직원이 미공개 게임 개발 정보 유출…퇴사 처리 및 접근권한 회수",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209866",
+      "published": "2026-12-01T01:39:16Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "여행 플랫폼 민다, 여행자·파트너 개인정보 유출…이름·전화번호 등 노출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209865",
+      "published": "2026-12-01T01:35:30Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "퍼블로그 해킹…고객 아이디·비밀번호·휴대전화번호 등 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209864",
+      "published": "2026-12-01T01:19:12Z"
+    },
+    {
+      "source": "boannews",
+      "title": "엑스게이트, 앤트로픽 ‘CVP’ 참여... 신규 보안 취약점 발굴",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147653",
+      "published": "2026-12-01T01:07:44Z"
+    },
+    {
+      "source": "boannews",
+      "title": "AI 도구 탓 아니었다... 구글, 계정 정지 오류 인정하고 문자 인증 복구 확대",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147650",
+      "published": "2026-12-01T01:00:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[전문가 칼럼-12] API는 달라졌는데, 취약점은 왜 낯익을까 ②",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209863",
+      "published": "2026-12-01T00:46:54Z"
+    },
+    {
+      "source": "boannews",
+      "title": "인터넷우체국 해킹 개인정보 유출 73만여명... 첫 조사보다 60만여명 늘어",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147652",
+      "published": "2026-12-01T00:35:00Z"
+    },
+    {
+      "source": "boannews",
+      "title": "협박까지 자동화... ‘2026년 AI 랜섬웨어’ 근황은?",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147648",
+      "published": "2026-12-01T00:20:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "크레버스, 고객상담 위탁업체 메타엠 해킹으로 개인정보 유출…교육업계까지 피해 확산",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209861",
+      "published": "2026-11-30T16:19:21Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "중국·북한 해커들, AI 해킹 도구 ‘아르텍스’로 전 세계 공격…한국 금융기관도 표적",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209859",
+      "published": "2026-11-30T15:05:01Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "인터넷우체국 해킹, 개인정보 유출 73만여 명으로 확대…8일간 공격 왜 몰랐나",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209858",
+      "published": "2026-11-30T14:39:54Z"
+    },
+    {
+      "source": "boannews",
+      "title": "미국판 수능 SAT 주관 기관 칼리지보드, AI 해킹 도구 공격에 일부 서비스 중단",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147614",
+      "published": "2026-11-30T09:00:00Z"
+    },
     {
       "source": "boannews",
       "title": "군 작전·군수 프로그램 돌리는 미 공군 클라우드 해킹 보도... 미확인 취약점 악용 정황",
@@ -62,94 +140,16 @@
       "published": "2026-11-30T03:31:14Z"
     },
     {
-      "source": "boannews",
-      "title": "KT스카이라이프, 고객 개인정보 유출... 유출 규모 파악 중",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147628",
-      "published": "2026-11-30T03:08:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "KT텔레캅, 취약계층 안전망 강화 위해 응급안전안심서비스 장비 기증",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147625",
-      "published": "2026-11-30T02:54:49Z"
-    },
-    {
-      "source": "boannews",
-      "title": "한국거래소, 상장공시시스템 뚫려 138명 개인정보 유출",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147629",
-      "published": "2026-11-30T02:52:47Z"
-    },
-    {
       "source": "dailysecu",
       "title": "일본 발전사 제라, 시스템 무단 접근으로 정보 428건 유출",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=209840",
       "published": "2026-11-30T02:31:23Z"
     },
     {
-      "source": "dailysecu",
-      "title": "공유기·웹캠 등 300만 대가 디도스 공격에 동원…미·캐나다·독일, 봇넷 4개 단속",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209838",
-      "published": "2026-11-30T02:13:29Z"
-    },
-    {
-      "source": "boannews",
-      "title": "직원 토큰으로 소스코드 접근... SAP, 사이버 보안 사고 공식 인정",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147621",
-      "published": "2026-11-30T01:58:48Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "한국거래소 해킹…상장공시시스템에 악성코드 삽입, 138명 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209837",
-      "published": "2026-11-30T01:08:53Z"
-    },
-    {
       "source": "kisa",
       "title": "SolarWinds 제품 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72333",
       "published": "2026-11-30"
-    },
-    {
-      "source": "dailysecu",
-      "title": "KISA 보호나라 침해사고 신고 시스템 일시 중단…이메일로 대체 접수",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209833",
-      "published": "2026-11-29T09:32:11Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "다나와 해킹, 일부 회원 이름·아이디·전화번호 유출 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209832",
-      "published": "2026-11-29T09:25:16Z"
-    },
-    {
-      "source": "boannews",
-      "title": "공공부문 해킹 사고 발생 시 기관장 등 감독자도 징계받는다",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147613",
-      "published": "2026-11-29T07:47:26Z"
-    },
-    {
-      "source": "boannews",
-      "title": "클라우드 관리 기능이 침입 통로로... 지엘아이넷 라우터·KVM에 악성코드",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147477",
-      "published": "2026-11-29T04:55:00Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "순창군립도서관 해킹…개인정보 7,000여 건 유출, ‘회수·삭제’ 검증은 어떻게?",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209831",
-      "published": "2026-11-29T03:51:21Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[단독] 어린이 화상영어 나오나우 해킹…해커, 수업 예약 무단 취소하고 잔여 수업 횟수도 변경",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209829",
-      "published": "2026-11-28T20:26:14Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[단독] 교인 7만 명 규모 평강제일교회 해킹…개인정보·신앙·건강 민감정보까지 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209828",
-      "published": "2026-11-28T20:12:25Z"
     },
     {
       "source": "kisa",
