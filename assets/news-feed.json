@@ -1,6 +1,144 @@
 {
-  "generated_at": "2026-12-01T22:42:00.705011Z",
+  "generated_at": "2026-12-02T21:37:05.197715Z",
   "articles": [
+    {
+      "source": "boannews",
+      "title": "테이블오더 1위 티오더 해킹... 점주 계정·고객 번호 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147722",
+      "published": "2026-12-02T09:52:00Z"
+    },
+    {
+      "source": "boannews",
+      "title": "세이퍼존, 10단계 방어 ‘사이버 아이언돔’으로 AI 해킹 대응",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147709",
+      "published": "2026-12-02T09:50:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "메타엠 해킹에 금융·항공·교육·유통업계 피해 확산…콜센터 위탁 보안관리 도마 위",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209912",
+      "published": "2026-12-02T08:14:58Z"
+    },
+    {
+      "source": "boannews",
+      "title": "인증 코드 만들어 주며 뒤로는 백도어... MS 스토어에 숨은 악성 앱 4개",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147693",
+      "published": "2026-12-02T08:00:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "클라우드 관리기업 옵스나우 해킹…고객정보와 AWS·Azure·GCP 연동 정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209911",
+      "published": "2026-12-02T07:57:01Z"
+    },
+    {
+      "source": "boannews",
+      "title": "몇 달 전 설치 파일에 취약점 그대로... 라즈베리파이, OS 설치 파일 매일 새로 만든다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147683",
+      "published": "2026-12-02T06:00:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "민병철유폰 해킹…수강 회원 개인정보·결제 내역·강사 평가정보까지 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209905",
+      "published": "2026-12-02T05:09:59Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "누적 회원 700만 소개팅 앱 ‘아만다’ 해킹…익명 게시글·위치정보까지 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209899",
+      "published": "2026-12-02T04:17:53Z"
+    },
+    {
+      "source": "boannews",
+      "title": "한국 최고의 AI 보안 인재는? 2026 AI 해킹방어대회(ACDC) 안랩 ‘Dropper’ 우승",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147708",
+      "published": "2026-12-02T03:44:27Z"
+    },
+    {
+      "source": "boannews",
+      "title": "녹화 표시도 없이 화면 생중계... 크롬 위장한 안드로이드 악성코드 ‘TZ랫’",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147694",
+      "published": "2026-12-02T03:00:00Z"
+    },
+    {
+      "source": "boannews",
+      "title": "병원 예약관리 플랫폼 ‘굿닥’ 9만3332명 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147703",
+      "published": "2026-12-02T02:06:11Z"
+    },
+    {
+      "source": "boannews",
+      "title": "[더존비즈온 사태] 12월2일 현황... 한화커넥트·굿닥 등 유출 의심 2곳 추가",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147699",
+      "published": "2026-12-02T01:58:00Z"
+    },
+    {
+      "source": "boannews",
+      "title": "LG유플러스, 고연령층·외국인 대상 보이스피싱 현장 교육 200회 돌파",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147697",
+      "published": "2026-12-02T01:17:30Z"
+    },
+    {
+      "source": "boannews",
+      "title": "스틸리언 연구원들, ‘화이트햇 2026’ 해킹대회 대학생부 1위",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147692",
+      "published": "2026-12-02T01:15:19Z"
+    },
+    {
+      "source": "boannews",
+      "title": "미 연방기관·기반시설 노린 AI 공격... CISA “AI 에이전트 동원된 침해 여러 건 대응”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147681",
+      "published": "2026-12-02T00:20:00Z"
+    },
+    {
+      "source": "kisa",
+      "title": "OpenSSL 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72340",
+      "published": "2026-12-02"
+    },
+    {
+      "source": "kisa",
+      "title": "HPE 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72339",
+      "published": "2026-12-02"
+    },
+    {
+      "source": "kisa",
+      "title": "Linux 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72338",
+      "published": "2026-12-02"
+    },
+    {
+      "source": "dailysecu",
+      "title": "씨큐비스타, AI 악용 데이터 유출 실시간 탐지…‘패킷사이버 v3.0 스케일업’ 출시",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209890",
+      "published": "2026-12-01T23:21:47Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "연말 쇼핑 시즌 노리는 해커들…AI 활용해 2주 걸릴 공격 10시간 만에 수행",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209889",
+      "published": "2026-12-01T23:18:55Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 카카오VX 브이엑스몰 해킹…고객 주문·배송 관련 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209887",
+      "published": "2026-12-01T22:57:07Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "굿닥 해킹…5만3,552명 개인정보 유출, 병원 접수 내역까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209886",
+      "published": "2026-12-01T22:53:33Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "스틸리언 연구원, ‘화이트햇 2026’ 해킹방어대회 대학생부 1위…국방부장관상 수상",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209885",
+      "published": "2026-12-01T22:45:11Z"
+    },
     {
       "source": "dailysecu",
       "title": "보람상조리더스 해킹…사원 개인정보 및 은행 계좌번호 유출",
@@ -20,130 +158,10 @@
       "published": "2026-12-01T11:32:35Z"
     },
     {
-      "source": "dailysecu",
-      "title": "더존비즈온 백업서버 해킹 여파로 한화커넥트도 정보 유출 우려",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209881",
-      "published": "2026-12-01T11:10:50Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "동아대 도서관 전자책 대여 시스템 해킹…개인정보 6만5,895건 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209880",
-      "published": "2026-12-01T11:02:58Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[단독] 망고페이 두 차례 해킹…결제·청구 고객 1,429명 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209879",
-      "published": "2026-12-01T10:55:15Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "NH투자증권 5,102명·한화생명 288명 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209878",
-      "published": "2026-12-01T10:05:54Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[단독] ERP 소프트웨어 기업 엔터인 해킹…임직원·거래처 등 개인정보 7천여 건 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209877",
-      "published": "2026-12-01T09:54:44Z"
-    },
-    {
       "source": "boannews",
       "title": "“알아서 군집화된 국가배후 AI, 곧 우리 軍 공격... 다음 표적은 AIDC”",
       "url": "https://www.boannews.com/news/articleView.html?idxno=147673",
       "published": "2026-12-01T09:10:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "피지컬 AI 생태계, 가장 취약한 고리는 어디인가",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147679",
-      "published": "2026-12-01T09:05:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "한화생명 개인정보 288명 유출... 고객·보험설계사 정보 빠져나가",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147675",
-      "published": "2026-12-01T08:35:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "NH투자증권도 개인정보 5102명 유출... “확인된 금전·2차 피해 없어”",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147676",
-      "published": "2026-12-01T08:30:10Z"
-    },
-    {
-      "source": "boannews",
-      "title": "“AI, ‘공격의 비대칭’ 불러왔다”... AI 시대, 달라지는 보안 인재상",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147672",
-      "published": "2026-12-01T08:25:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "AI 코딩 도구에 정찰·도구 제작 맡겼다... 라이시다 연계 공격자, 교육·의료기관에 랜섬웨어",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147662",
-      "published": "2026-12-01T08:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "초고속 AI 해킹 위협 현실화, 실시간 ‘자율방어’ 체계 구축 속도",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147671",
-      "published": "2026-12-01T07:31:36Z"
-    },
-    {
-      "source": "boannews",
-      "title": "군 보조금 서한으로 위장한 메일... 우크라이나 지방정부에 악성코드 ‘아잘레아’ 유포",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147658",
-      "published": "2026-12-01T07:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "‘정보보호 인재혁신협의체’ 출범... “AI 시대 보안 인재의 질적 성장 이끌겠다”",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147670",
-      "published": "2026-12-01T06:49:03Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "NordVPN 차세대 안티바이러스, 연간 피싱 사이트 92% 차단 및 오탐 0건 기록",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209875",
-      "published": "2026-12-01T06:34:13Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "엑스게이트, 앤트로픽 AI 활용해 신규 보안 취약점 발굴",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209873",
-      "published": "2026-12-01T06:12:17Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "위드네트웍스, AI 공격 대응 전자책 무료 배포",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209872",
-      "published": "2026-12-01T06:07:26Z"
-    },
-    {
-      "source": "boannews",
-      "title": "이두희 국방부차관 “軍, AI로 사이버전 역량 강화할 것”... 화이트햇 2026",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147669",
-      "published": "2026-12-01T05:57:35Z"
-    },
-    {
-      "source": "boannews",
-      "title": "신분증 앱까지 멈춰... 체코, 정부 포털 공격 시도에 대국민 디지털 서비스 3종 차단",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147651",
-      "published": "2026-12-01T05:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "AI 에이전트 시대, 사람 밖으로 번진 공격 표면... ‘비인간 신원(NHI)’ 통제가 답이다",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147665",
-      "published": "2026-12-01T02:20:00Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "코그(KOG), 내부 직원이 미공개 게임 개발 정보 유출…퇴사 처리 및 접근권한 회수",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209866",
-      "published": "2026-12-01T01:39:16Z"
     },
     {
       "source": "kisa",
@@ -162,24 +180,6 @@
       "title": "WordPress 플러그인 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72335",
       "published": "2026-12-01"
-    },
-    {
-      "source": "kisa",
-      "title": "Vite 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72334",
-      "published": "2026-12-01"
-    },
-    {
-      "source": "kisa",
-      "title": "SolarWinds 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72333",
-      "published": "2026-11-30"
-    },
-    {
-      "source": "kisa",
-      "title": "Palo Alto Networks 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72332",
-      "published": "2026-11-27"
     }
   ]
 }
