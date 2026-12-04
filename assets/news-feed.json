@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-04T13:53:34.275149Z",
+  "generated_at": "2026-12-04T23:16:40.421002Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209971",
+      "published": "2026-12-04T15:32:50Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209970",
+      "published": "2026-12-04T14:50:18Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 절세로봇 서버 11개월간 해킹 정황…주민등록번호·홈택스 비밀번호 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209969",
+      "published": "2026-12-04T14:39:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209968",
+      "published": "2026-12-04T14:18:29Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 자동이체 서비스 효성에프엠에스 해킹…개인정보·계좌번호·신용카드 번호 일부 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209967",
+      "published": "2026-12-04T14:11:38Z"
+    },
     {
       "source": "boannews",
       "title": "손기욱 한국사이버안보학회장 “AIDC 보안, ‘회복력 내재화’가 핵심”",
@@ -92,12 +122,6 @@
       "published": "2026-12-04T01:36:32Z"
     },
     {
-      "source": "dailysecu",
-      "title": "손기욱 교수 “AI 데이터센터, 완벽한 방어보다 공격에도 살아남는 사이버회복력 확보해야”",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209951",
-      "published": "2026-12-04T00:04:04Z"
-    },
-    {
       "source": "boannews",
       "title": "[카드뉴스] 카드사 해킹, 카드번호 유출 없어도 위험…‘부정결제 취소’ 사칭 주의",
       "url": "https://www.boannews.com/news/articleView.html?idxno=147764",
@@ -132,30 +156,6 @@
       "title": "Spring 제품 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73298",
       "published": "2026-12-04"
-    },
-    {
-      "source": "dailysecu",
-      "title": "아발론교육 해킹, 운영 종료 10~22년 된 캠퍼스 회원정보까지 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209950",
-      "published": "2026-12-03T23:13:25Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "가락시장 중앙청과 업무시스템 해킹…고객 개인정보 4000여 건 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209949",
-      "published": "2026-12-03T23:05:34Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "나노기술연구협의회, 해킹으로 관리자 계정 탈취·회원정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209947",
-      "published": "2026-12-03T22:58:57Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[단독] 골프존카운티 해킹…고객 이름·연락처·골프장 예약정보 유출 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209945",
-      "published": "2026-12-03T22:53:55Z"
     },
     {
       "source": "boannews",
