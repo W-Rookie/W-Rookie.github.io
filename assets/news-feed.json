@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-04T23:16:40.421002Z",
+  "generated_at": "2026-12-05T07:51:10.474536Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "[단독] 사이먼글로벌보험중개 해킹…주민번호·질병 진단명 유출 위험, 지난해 해킹 올해 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209980",
+      "published": "2026-12-05T07:35:05Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 다날엔터 음원 플랫폼 ‘오로라’ 해킹으로 회원 2,625명 개인정보 유출…주민번호·계좌번호 포함",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209979",
+      "published": "2026-12-05T06:44:18Z"
+    },
+    {
+      "source": "boannews",
+      "title": "[단독] 국내 언론사 4곳 악성 스크립트 감염... iOS 18 구버전 노렸다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147798",
+      "published": "2026-12-05T04:12:45Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "프랑스 BRED 은행 해킹…고객 계좌정보 유출로 온라인뱅킹 일시 중단",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209977",
+      "published": "2026-12-05T03:08:39Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "독일 의료기관 랜섬웨어 공격…환자 최대 22만5,000명 정보 영향 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209976",
+      "published": "2026-12-05T02:43:08Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "일본 다이소, 매장 특별주문 정보 26만6,080건 유출…상품명과 수령 점포까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209975",
+      "published": "2026-12-05T02:36:25Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "아크로니스 백업 플러그인 취약점 실제 해킹에 악용…버전 1.9.4도 점검 대상",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209974",
+      "published": "2026-12-05T02:24:15Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "라쿠텐증권 고객정보 약 441만 건 유출…시험 서버에 실명 데이터 보관",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209973",
+      "published": "2026-12-05T02:12:25Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[이슈 진단] 더존비즈온·메타엠 이어 누적 고객사 400곳 이상 스펙트라 해킹...네이트 유출 정황, 추가 피해 기업 확산 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209972",
+      "published": "2026-12-05T01:48:52Z"
+    },
     {
       "source": "dailysecu",
       "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
@@ -26,40 +80,10 @@
       "published": "2026-12-04T14:18:29Z"
     },
     {
-      "source": "dailysecu",
-      "title": "[단독] 자동이체 서비스 효성에프엠에스 해킹…개인정보·계좌번호·신용카드 번호 일부 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209967",
-      "published": "2026-12-04T14:11:38Z"
-    },
-    {
       "source": "boannews",
       "title": "손기욱 한국사이버안보학회장 “AIDC 보안, ‘회복력 내재화’가 핵심”",
       "url": "https://www.boannews.com/news/articleView.html?idxno=147794",
       "published": "2026-12-04T09:35:08Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "캐시워크 관리자 계정 해킹…회원 17명 개인정보 유출, 인증 토큰까지 노출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209966",
-      "published": "2026-12-04T09:07:28Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "심리상담 플랫폼 트로스트 해킹…정신과 진료 경험·상담사 메모·감정일기까지 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209965",
-      "published": "2026-12-04T09:01:27Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "NH투자증권·삼성증권 해킹 피해 확대…각각 2859명·1727명 개인정보 유출 추가 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209963",
-      "published": "2026-12-04T08:50:40Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "한국해킹보안협회, 11일 '제17회 SecureKorea 2026 컨퍼런스' 개최",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209962",
-      "published": "2026-12-04T08:48:19Z"
     },
     {
       "source": "boannews",
@@ -72,18 +96,6 @@
       "title": "내년 정보보호 공시 의무 대상 4.2배 확대... 기업 담당자가 알아야 할 것은?",
       "url": "https://www.boannews.com/news/articleView.html?idxno=147788",
       "published": "2026-12-04T08:20:00Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "엔피코어, 일본 보안 기업 사쿠사와 손잡고 '랜섬마루' 현지 보급",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209960",
-      "published": "2026-12-04T08:19:01Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "코헤시티, 오픈AI 사이버 모델로 제품 보안 취약점 사전 점검",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209959",
-      "published": "2026-12-04T08:12:38Z"
     },
     {
       "source": "boannews",
@@ -114,12 +126,6 @@
       "title": "[한국정보보호학회 칼럼] ‘지금 수확해 나중에 해독’하는 양자 위협... 국가 연구망·데이터 전환 시급하다",
       "url": "https://www.boannews.com/news/articleView.html?idxno=147786",
       "published": "2026-12-04T06:53:00Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "웰컴페이먼츠 해킹, 카드번호 일부도 유출됐다…고객 35명 추가 통지",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209952",
-      "published": "2026-12-04T01:36:32Z"
     },
     {
       "source": "boannews",
@@ -173,12 +179,6 @@
       "source": "kisa",
       "title": "HPE 제품 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72339",
-      "published": "2026-12-02"
-    },
-    {
-      "source": "kisa",
-      "title": "Linux 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=72338",
       "published": "2026-12-02"
     }
   ]
