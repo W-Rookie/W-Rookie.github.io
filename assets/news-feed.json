@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-05T07:51:10.474536Z",
+  "generated_at": "2026-12-05T17:15:24.379695Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "[긴급 보안점검] IBM·빔·팀뷰어·장고 취약점 19건…KISA, 보안 업데이트 권고",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209992",
+      "published": "2026-12-05T09:27:12Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "과기정통부, 내년 민간 정보보호 예산 5,265억원…AI 해킹 대응에 1,750억원 규모 신규 사업 추진",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209991",
+      "published": "2026-12-05T09:16:14Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "AI 해킹 시대, 대한민국 ‘보안 주권’ 어떻게 확보할 것인가…산학연 전문가 정책 모색",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209989",
+      "published": "2026-12-05T08:52:24Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "금감원, 대출중개법인 130여 곳에 AI 해킹 대응 주문…보험중개·금융 위탁업체 보안도 비상",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209988",
+      "published": "2026-12-05T08:44:46Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "개인정보 유출 증거 은폐·폐기 신고에 포상금…개인정보위, 내년 예산 1,099억원 확정",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209986",
+      "published": "2026-12-05T08:30:44Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "내년부터 코스피·코스닥 상장사 정보보호 공시 의무 확대…기업 보안 투자 투명성 높인다",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209985",
+      "published": "2026-12-05T08:23:48Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "정부, 사이버보안 특화 AI 개발에 450억원 투입…고품질 보안 데이터 확보·공급 추진",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209983",
+      "published": "2026-12-05T08:19:37Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "개인정보 유출 잇따르자 금융결제원, CMS·지로 이용기관에 출금동의 확인 요청",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209982",
+      "published": "2026-12-05T08:10:12Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209981",
+      "published": "2026-12-05T08:03:05Z"
+    },
     {
       "source": "dailysecu",
       "title": "[단독] 사이먼글로벌보험중개 해킹…주민번호·질병 진단명 유출 위험, 지난해 해킹 올해 확인",
@@ -24,60 +78,6 @@
       "title": "프랑스 BRED 은행 해킹…고객 계좌정보 유출로 온라인뱅킹 일시 중단",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=209977",
       "published": "2026-12-05T03:08:39Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "독일 의료기관 랜섬웨어 공격…환자 최대 22만5,000명 정보 영향 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209976",
-      "published": "2026-12-05T02:43:08Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "일본 다이소, 매장 특별주문 정보 26만6,080건 유출…상품명과 수령 점포까지",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209975",
-      "published": "2026-12-05T02:36:25Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "아크로니스 백업 플러그인 취약점 실제 해킹에 악용…버전 1.9.4도 점검 대상",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209974",
-      "published": "2026-12-05T02:24:15Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "라쿠텐증권 고객정보 약 441만 건 유출…시험 서버에 실명 데이터 보관",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209973",
-      "published": "2026-12-05T02:12:25Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[이슈 진단] 더존비즈온·메타엠 이어 누적 고객사 400곳 이상 스펙트라 해킹...네이트 유출 정황, 추가 피해 기업 확산 우려",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209972",
-      "published": "2026-12-05T01:48:52Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "알뜰폰 프리텔레콤 해킹…고객 5만7731명 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209971",
-      "published": "2026-12-04T15:32:50Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "해킹으로 운영자금 탈취당한 이나인페이...추가 조사서 258명 개인정보 유출 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209970",
-      "published": "2026-12-04T14:50:18Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[단독] 절세로봇 서버 11개월간 해킹 정황…주민등록번호·홈택스 비밀번호 유출 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209969",
-      "published": "2026-12-04T14:39:00Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "그레이트북스 개인정보 유출…회원 아이디·암호화된 비밀번호까지",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209968",
-      "published": "2026-12-04T14:18:29Z"
     },
     {
       "source": "boannews",
