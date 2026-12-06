@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-06T13:33:35.444892Z",
+  "generated_at": "2026-12-06T22:48:26.428252Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "NHN클라우드 보안 비상…광주 리전 해킹·평촌 공공기관용 클라우드 디도스 공격",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210011",
+      "published": "2026-12-06T22:43:24Z"
+    },
     {
       "source": "boannews",
       "title": "공소청 복지망 침해로 1만3927명 정보 유출... 검사 사칭 피싱 주의",
@@ -72,12 +78,6 @@
       "title": "리눅스 방화벽이 다른 포트로 오인…IPv6 접근 제한 우회 결함 패치",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210000",
       "published": "2026-12-06T01:57:01Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "일본 크루즈 클라우드 해킹…호텔 투숙객 여권번호 등 약 4,000건 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209999",
-      "published": "2026-12-06T01:53:33Z"
     },
     {
       "source": "boannews",
