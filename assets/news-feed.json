@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-05T17:15:24.379695Z",
+  "generated_at": "2026-12-06T01:42:46.089893Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "애저 API 관리 결함, 노르웨이 에너지 기업 공격에 악용…노출된 비밀키 교체해야",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209997",
+      "published": "2026-12-06T01:40:04Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "믹스패널, 미디어 업로드 기능 통해 침입…공격 시작 나흘 뒤 이상 활동 탐지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209995",
+      "published": "2026-12-06T01:29:38Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "옴니커넥트 해킹, 마인드게이즈 회원 비밀번호·성격검사 결과·시선추적 기록 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209993",
+      "published": "2026-12-06T01:06:24Z"
+    },
     {
       "source": "dailysecu",
       "title": "[긴급 보안점검] IBM·빔·팀뷰어·장고 취약점 19건…KISA, 보안 업데이트 권고",
@@ -56,28 +74,10 @@
       "published": "2026-12-05T08:03:05Z"
     },
     {
-      "source": "dailysecu",
-      "title": "[단독] 사이먼글로벌보험중개 해킹…주민번호·질병 진단명 유출 위험, 지난해 해킹 올해 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209980",
-      "published": "2026-12-05T07:35:05Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[단독] 다날엔터 음원 플랫폼 ‘오로라’ 해킹으로 회원 2,625명 개인정보 유출…주민번호·계좌번호 포함",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209979",
-      "published": "2026-12-05T06:44:18Z"
-    },
-    {
       "source": "boannews",
       "title": "[단독] 국내 언론사 4곳 악성 스크립트 감염... iOS 18 구버전 노렸다",
       "url": "https://www.boannews.com/news/articleView.html?idxno=147798",
       "published": "2026-12-05T04:12:45Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "프랑스 BRED 은행 해킹…고객 계좌정보 유출로 온라인뱅킹 일시 중단",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209977",
-      "published": "2026-12-05T03:08:39Z"
     },
     {
       "source": "boannews",
