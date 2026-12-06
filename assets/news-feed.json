@@ -1,77 +1,83 @@
 {
-  "generated_at": "2026-12-06T01:42:46.089893Z",
+  "generated_at": "2026-12-06T13:33:35.444892Z",
   "articles": [
     {
-      "source": "dailysecu",
-      "title": "애저 API 관리 결함, 노르웨이 에너지 기업 공격에 악용…노출된 비밀키 교체해야",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209997",
-      "published": "2026-12-06T01:40:04Z"
+      "source": "boannews",
+      "title": "공소청 복지망 침해로 1만3927명 정보 유출... 검사 사칭 피싱 주의",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147803",
+      "published": "2026-12-06T11:10:00Z"
     },
     {
       "source": "dailysecu",
-      "title": "믹스패널, 미디어 업로드 기능 통해 침입…공격 시작 나흘 뒤 이상 활동 탐지",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209995",
-      "published": "2026-12-06T01:29:38Z"
+      "title": "공소청도 해킹당했다…전·현직 직원 1만3927명 개인정보 유출, 국가기관 보안 책임도 엄격히 물어야",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210010",
+      "published": "2026-12-06T07:12:20Z"
     },
     {
       "source": "dailysecu",
-      "title": "옴니커넥트 해킹, 마인드게이즈 회원 비밀번호·성격검사 결과·시선추적 기록 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209993",
-      "published": "2026-12-06T01:06:24Z"
+      "title": "공소청 직원 전용 사이트 해킹…전·현직 직원 1만3927명 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210009",
+      "published": "2026-12-06T07:04:24Z"
     },
     {
       "source": "dailysecu",
-      "title": "[긴급 보안점검] IBM·빔·팀뷰어·장고 취약점 19건…KISA, 보안 업데이트 권고",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209992",
-      "published": "2026-12-05T09:27:12Z"
+      "title": "에프앤가이드 개인정보 유출 사고…금융정보 서비스 4종 영향, 피해 규모 조사 중",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210008",
+      "published": "2026-12-06T06:26:08Z"
     },
     {
       "source": "dailysecu",
-      "title": "과기정통부, 내년 민간 정보보호 예산 5,265억원…AI 해킹 대응에 1,750억원 규모 신규 사업 추진",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209991",
-      "published": "2026-12-05T09:16:14Z"
+      "title": "소개팅 앱 아만다 해킹 피해 확대…본인인증용 셀카·지인 연락처·채팅 메시지까지 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210007",
+      "published": "2026-12-06T05:09:44Z"
     },
     {
       "source": "dailysecu",
-      "title": "AI 해킹 시대, 대한민국 ‘보안 주권’ 어떻게 확보할 것인가…산학연 전문가 정책 모색",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209989",
-      "published": "2026-12-05T08:52:24Z"
+      "title": "평강제일교회, 위탁업체 해킹으로 교인 4,788명 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210006",
+      "published": "2026-12-06T04:59:47Z"
     },
     {
       "source": "dailysecu",
-      "title": "금감원, 대출중개법인 130여 곳에 AI 해킹 대응 주문…보험중개·금융 위탁업체 보안도 비상",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209988",
-      "published": "2026-12-05T08:44:46Z"
+      "title": "회계 클라우드와 공급망 관리 서비스 동시 중단…일본 B-EN-G 고객 4곳 랜섬웨어 피해",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210005",
+      "published": "2026-12-06T04:54:09Z"
     },
     {
       "source": "dailysecu",
-      "title": "개인정보 유출 증거 은폐·폐기 신고에 포상금…개인정보위, 내년 예산 1,099억원 확정",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209986",
-      "published": "2026-12-05T08:30:44Z"
+      "title": "일본 홋코쿠은행 방문예약 정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210004",
+      "published": "2026-12-06T04:51:48Z"
     },
     {
       "source": "dailysecu",
-      "title": "내년부터 코스피·코스닥 상장사 정보보호 공시 의무 확대…기업 보안 투자 투명성 높인다",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209985",
-      "published": "2026-12-05T08:23:48Z"
+      "title": "미즈노 체육시설 해킹, 일본 지자체로 영향 확산…보호자 이름·학교명까지 유출 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210003",
+      "published": "2026-12-06T04:48:54Z"
     },
     {
       "source": "dailysecu",
-      "title": "정부, 사이버보안 특화 AI 개발에 450억원 투입…고품질 보안 데이터 확보·공급 추진",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209983",
-      "published": "2026-12-05T08:19:37Z"
+      "title": "해비치호텔앤드리조트 해킹…호텔·골프장 4곳 개인정보 유출 관련 공지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210002",
+      "published": "2026-12-06T04:41:33Z"
     },
     {
       "source": "dailysecu",
-      "title": "개인정보 유출 잇따르자 금융결제원, CMS·지로 이용기관에 출금동의 확인 요청",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209982",
-      "published": "2026-12-05T08:10:12Z"
+      "title": "지엘아이넷, 공유기 해킹 조사 중 고객 장비에 원격 접속…시간대와 목적지 공개",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210001",
+      "published": "2026-12-06T02:03:52Z"
     },
     {
       "source": "dailysecu",
-      "title": "[단독] 웅진씽크빅 해킹, 보호자·자녀 개인정보 유출…자녀 이름·생년월일에 수학 진단평가 응시 이력까지",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209981",
-      "published": "2026-12-05T08:03:05Z"
+      "title": "리눅스 방화벽이 다른 포트로 오인…IPv6 접근 제한 우회 결함 패치",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210000",
+      "published": "2026-12-06T01:57:01Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "일본 크루즈 클라우드 해킹…호텔 투숙객 여권번호 등 약 4,000건 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209999",
+      "published": "2026-12-06T01:53:33Z"
     },
     {
       "source": "boannews",
@@ -162,12 +168,6 @@
       "title": "Spring 제품 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73298",
       "published": "2026-12-04"
-    },
-    {
-      "source": "boannews",
-      "title": "계정 하나 뚫린 ‘솔트웨어’… 고객사 AWS 키 유출 가능성",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147772",
-      "published": "2026-12-03T09:20:21Z"
     },
     {
       "source": "kisa",
