@@ -1,6 +1,48 @@
 {
-  "generated_at": "2026-12-08T15:32:06.443580Z",
+  "generated_at": "2026-12-09T01:52:29.810982Z",
   "articles": [
+    {
+      "source": "boannews",
+      "title": "[배종찬의 보안 빅데이터] LG에너지솔루션 ‘해킹 셧다운’의 뼈아픈 경고",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147877",
+      "published": "2026-12-09T01:29:59Z"
+    },
+    {
+      "source": "boannews",
+      "title": "오내피플, 가족친화인증 재인증 획득 및 2029년까지 자격 유지",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147878",
+      "published": "2026-12-09T01:25:52Z"
+    },
+    {
+      "source": "boannews",
+      "title": "“에이전트 3개가 역할분담”... S2W, AI 모의해킹 플랫폼 ‘아트라’ 출시",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147875",
+      "published": "2026-12-09T01:19:41Z"
+    },
+    {
+      "source": "boannews",
+      "title": "[카드뉴스] \"올리브영 790명 유출, 일반 고객은 45명뿐?\"… 해킹 아닌 '시스템 권한 오류'의 전말",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147872",
+      "published": "2026-12-09T00:52:08Z"
+    },
+    {
+      "source": "boannews",
+      "title": "앤트로픽, 클로드 활용한 현행 암호 공격 연구 금지",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147869",
+      "published": "2026-12-09T00:38:19Z"
+    },
+    {
+      "source": "boannews",
+      "title": "고영테크놀로지 기술자료 유출됐나... 해커, 협상 안 하자 데이터 공개",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147859",
+      "published": "2026-12-08T23:20:00Z"
+    },
+    {
+      "source": "boannews",
+      "title": "조작 메일 열면 악성 코드 실행될 수도... 마이크로소프트 익스체인지 결함 악용 중",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147840",
+      "published": "2026-12-08T22:15:00Z"
+    },
     {
       "source": "boannews",
       "title": "현대카드, 가맹점주 80만명 개인정보 유출... AI 악용 가능성",
@@ -68,18 +110,6 @@
       "published": "2026-12-08T05:45:00Z"
     },
     {
-      "source": "boannews",
-      "title": "그룹아이비, 2027 보안 전망 발표… AI 공격 확산·예측 방어 강조",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147853",
-      "published": "2026-12-08T05:31:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "안랩 “내년 사이버 위협 전망 키워드 ‘에이전트’(AGENT)”",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147854",
-      "published": "2026-12-08T05:05:00Z"
-    },
-    {
       "source": "dailysecu",
       "title": "육상 업무망 뚫고 운항 중인 선박 멈춘다...싸이터, 2027 해양 사이버 위협 백서 발간",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210065",
@@ -90,36 +120,6 @@
       "title": "2027년 AI 악용한 금융·공급망 해킹 확산...예측 보안으로 전환해야",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210061",
       "published": "2026-12-08T04:14:50Z"
-    },
-    {
-      "source": "boannews",
-      "title": "KISA, 자체 복구 도구 3종으로 162억원 규모 랜섬웨어 피해 예방",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147842",
-      "published": "2026-12-08T03:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "배달 주소까지 담겼다... 도어대시 해킹 유출 데이터에 이메일 2억7400만 개",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147834",
-      "published": "2026-12-08T02:40:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "선사·항만·조선소 랜섬웨어 224% 급증... 선박 제어망 침투 경고",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147849",
-      "published": "2026-12-08T02:22:53Z"
-    },
-    {
-      "source": "boannews",
-      "title": "FIDO 얼라이언스, 피싱 취약 ‘SMS OTP’ 대체할 차세대 전화번호 인증 표준화 착수",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147844",
-      "published": "2026-12-08T02:04:02Z"
-    },
-    {
-      "source": "boannews",
-      "title": "“엄청난 변화에 대비하라”... 영국 MI6 국장, AI 위험과 사이버 혼란 경고",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147807",
-      "published": "2026-12-08T01:02:57Z"
     },
     {
       "source": "dailysecu",
