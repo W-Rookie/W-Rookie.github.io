@@ -1,6 +1,156 @@
 {
-  "generated_at": "2026-12-10T08:51:36.192455Z",
+  "generated_at": "2026-12-11T05:55:03.862442Z",
   "articles": [
+    {
+      "source": "boannews",
+      "title": "티오리 ‘진트’ 팀, 클라우드 해킹 대회 ‘제로데이 클라우드 2026’ 최종 3위",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147949",
+      "published": "2026-12-11T05:52:01Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "체크멀, ‘2026년 가족친화기업 인증’ 획득...일·가정 양립 문화 정착",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210177",
+      "published": "2026-12-11T05:38:02Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "대법원 비공개 판례 데이터 21건 유출…29명 성명·형선고 내역 노출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210176",
+      "published": "2026-12-11T05:27:53Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "테이텀, ‘2026 정보보호산업인의 밤’서 과기정통부 장관 표창-장관상 동시 수상",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210175",
+      "published": "2026-12-11T05:20:31Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 더스트아이, 국내 화장품 쇼핑몰 해킹 정황 탐지...중국 해커 \"16만여 건 탈취\" 주장...AI 공격 도구 '아르텍스' 사용 추정",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210173",
+      "published": "2026-12-11T05:03:02Z"
+    },
+    {
+      "source": "boannews",
+      "title": "美 의원, “FBI 해킹에 판사·백악관 직원 신원조사 자료도 유출”... 파텔 국장 출석 요구",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147928",
+      "published": "2026-12-11T04:46:05Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "티오리 ‘진트’ 팀, 글로벌 클라우드 해킹 대회 ‘제로데이 클라우드 2026’ 3위 입상",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210168",
+      "published": "2026-12-11T04:16:03Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "랜섬웨어 조직 메타인크립터, 국내 기업 2곳 해킹 주장…총 100만 달러 요구",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210167",
+      "published": "2026-12-11T03:44:44Z"
+    },
+    {
+      "source": "boannews",
+      "title": "대사관 주거비·급여 보내던 시스템 멈춰... 미국 국무부, 사이버 침해 인정",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147864",
+      "published": "2026-12-11T02:13:57Z"
+    },
+    {
+      "source": "boannews",
+      "title": "넥스원소프트, KB국민카드에 통합인증 서비스 ‘넥스비싸인’ 공급",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147936",
+      "published": "2026-12-11T02:02:09Z"
+    },
+    {
+      "source": "boannews",
+      "title": "LG CNS·LG엔솔·LG전자 침해조사 민관합동조사단 구성",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147941",
+      "published": "2026-12-11T02:01:16Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "NHN 자회사 와플랫도 해킹, AI 노인 돌봄 서비스 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210166",
+      "published": "2026-12-11T01:44:13Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "공영장례 지원단체 나눔과나눔 해킹…유족 주민번호·가족관계증명서 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210165",
+      "published": "2026-12-11T01:34:03Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "일본 NHN테코러스 해킹 피해 확산…사이게임즈 데이터 유출·게임 5종 AWS 이전, 이메일 서비스도 중단",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210164",
+      "published": "2026-12-11T01:24:46Z"
+    },
+    {
+      "source": "boannews",
+      "title": "미국 사이버사령부 내부망 2곳 외국 세력에 뚫려... 국방부는 SW 개발 중단",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147921",
+      "published": "2026-12-11T01:24:35Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "NHN클라우드 해킹 여파 인크로스도 피해…SK텔레콤 ‘티딜’ 고객 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210163",
+      "published": "2026-12-11T01:11:29Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "엔키화이트햇, 코스닥 상장…AI 모의해킹 자동화·글로벌 시장 공략 본격화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210162",
+      "published": "2026-12-11T01:03:44Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "숭실대, NHN클라우드 해킹 여파로 31,718명 개인정보 유출…추가 피해 조사 중",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210161",
+      "published": "2026-12-11T00:56:35Z"
+    },
+    {
+      "source": "boannews",
+      "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147871",
+      "published": "2026-12-11T00:53:07Z"
+    },
+    {
+      "source": "kisa",
+      "title": "Microsoft 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73321",
+      "published": "2026-12-11"
+    },
+    {
+      "source": "kisa",
+      "title": "GeoServer 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73320",
+      "published": "2026-12-11"
+    },
+    {
+      "source": "kisa",
+      "title": "Palo Alto Networks 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73319",
+      "published": "2026-12-11"
+    },
+    {
+      "source": "kisa",
+      "title": "F5 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73318",
+      "published": "2026-12-11"
+    },
+    {
+      "source": "boannews",
+      "title": "공개형 AI도 해킹 실력 최첨단급... 영국 AISI, 키미·미토스 5 비교 시험",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147901",
+      "published": "2026-12-10T23:25:19Z"
+    },
+    {
+      "source": "boannews",
+      "title": "대법원 포털 우회 접근... 비공개 판례 데이터 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147918",
+      "published": "2026-12-10T09:05:55Z"
+    },
     {
       "source": "boannews",
       "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
@@ -14,124 +164,10 @@
       "published": "2026-12-10T08:25:45Z"
     },
     {
-      "source": "dailysecu",
-      "title": "코웨이 해킹으로 고객 7만 8,000명 개인정보 유출…모바일 주문 시스템 인증 취약점 악용",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210158",
-      "published": "2026-12-10T07:43:46Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "롯데온 해킹, 회원 714만 명 개인정보 유출…환불계좌·공동현관 비밀번호까지",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210157",
-      "published": "2026-12-10T07:38:47Z"
-    },
-    {
       "source": "boannews",
       "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
       "url": "https://www.boannews.com/news/articleView.html?idxno=147913",
       "published": "2026-12-10T07:38:07Z"
-    },
-    {
-      "source": "boannews",
-      "title": "개인정보위, 중소기업에 유출 예방 기술 지원",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147914",
-      "published": "2026-12-10T07:35:51Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "홍성욱 에어코드 대표, 정보보호산업 발전 유공 과기정통부 장관 표창",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210156",
-      "published": "2026-12-10T07:14:48Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "국민성장펀드, AI 보안 6대 주력 투자 분야로 선정…사이버 위협 탐지·산업보안 기업 지원",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210154",
-      "published": "2026-12-10T06:57:06Z"
-    },
-    {
-      "source": "boannews",
-      "title": "초등교사 45만명 개인정보 유출... 교육 콘텐츠 기업 아이스크림미디어 과징금 17억원",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147911",
-      "published": "2026-12-10T06:55:27Z"
-    },
-    {
-      "source": "boannews",
-      "title": "패치 하루 만에 공격 시도 잇따라... 마이크로소프트 ASP.NET 결함 ‘NemesIIS’ 노려",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147902",
-      "published": "2026-12-10T06:30:00Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "AI스페라, 사이버 위협 인텔리전스 기술력으로 과기정통부 장관 표창 수상",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210145",
-      "published": "2026-12-10T05:52:53Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "SGA솔루션즈, 성평등가족부 ‘가족친화인증’ 획득",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210144",
-      "published": "2026-12-10T05:39:34Z"
-    },
-    {
-      "source": "boannews",
-      "title": "인증 없이 데이터 읽고 바꿀 수도... SAP, 위험도 만점 결함 2개 등 12월 보안 패치",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147870",
-      "published": "2026-12-10T05:34:32Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "“공장 폐쇄망도 더 이상 안전지대 아니다”…국내 산업설비망서 랜섬웨어·이상 통신 발견",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210143",
-      "published": "2026-12-10T05:26:19Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "싸이터, 선박 사이버보안 기술 ‘싸이터-TM’으로 과기정통부 장관상 수상",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210141",
-      "published": "2026-12-10T05:08:46Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "넥스원소프트, KB국민카드 금융서비스에 통합인증 ‘넥스비싸인’ 적용",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210140",
-      "published": "2026-12-10T04:51:30Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "정부, 사이버보안 특화 AI에 1,200억원 규모 투자 추진…AI 보안 서비스 보급에 500억원",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210138",
-      "published": "2026-12-10T04:38:01Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "국가안보실, AI 해킹 대응 국가 전략 공개…독자적 사이버보안 AI 모델 개발",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210136",
-      "published": "2026-12-10T04:30:37Z"
-    },
-    {
-      "source": "boannews",
-      "title": "상시평가 해킹 이어 오발송까지... 금융보안원 내부 통제 도마",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147906",
-      "published": "2026-12-10T04:23:49Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "엔피코어, 인도네시아 마케팅 포럼 AMS서 AI 사칭 공격·계정 탈취 대응책 발표",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210135",
-      "published": "2026-12-10T04:07:13Z"
-    },
-    {
-      "source": "boannews",
-      "title": "‘허가된 권한’ 내년 주요 과제 부상... AI 에이전트 노린 공격 주의보",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147908",
-      "published": "2026-12-10T02:21:11Z"
-    },
-    {
-      "source": "boannews",
-      "title": "랜섬웨어 지급 금지, 레드팀 면책... 영국, 수차례 미룬 국가 사이버 행동계획 공개",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147895",
-      "published": "2026-12-10T02:04:24Z"
     },
     {
       "source": "kisa",
@@ -144,42 +180,6 @@
       "title": "Adobe 제품 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73316",
       "published": "2026-12-10"
-    },
-    {
-      "source": "kisa",
-      "title": "MongoDB 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73315",
-      "published": "2026-12-10"
-    },
-    {
-      "source": "kisa",
-      "title": "Linux 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73314",
-      "published": "2026-12-10"
-    },
-    {
-      "source": "kisa",
-      "title": "Fortinet 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73310",
-      "published": "2026-12-10"
-    },
-    {
-      "source": "boannews",
-      "title": "배경훈 부총리 “AI 보안 예산 늘릴 것”... 2026 정보보호 산업인의 밤",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147886",
-      "published": "2026-12-09T09:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "“침투부터 유출, 30분이면 충분했다... 보안 체계 전반 점검해야”",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147893",
-      "published": "2026-12-09T08:48:30Z"
-    },
-    {
-      "source": "kisa",
-      "title": "TeamViewer 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73309",
-      "published": "2026-12-09"
     }
   ]
 }
