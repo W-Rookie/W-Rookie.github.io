@@ -1,6 +1,90 @@
 {
-  "generated_at": "2026-12-11T05:55:03.862442Z",
+  "generated_at": "2026-12-12T01:33:13.431328Z",
   "articles": [
+    {
+      "source": "boannews",
+      "title": "“ 10대 국가전략기술 시설 보안 강화”... 국가안보실, 민관군 사이버안보 공동대응 회의",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147958",
+      "published": "2026-12-12T01:21:44Z"
+    },
+    {
+      "source": "boannews",
+      "title": "강남언니, 시술 내역·사진도 유출... 7월에도 172만명 피해",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147957",
+      "published": "2026-12-12T01:13:02Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "기업 ESG 보고서 작성 플랫폼 해킹… 퀀티파이드이에스지 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210193",
+      "published": "2026-12-11T12:22:36Z"
+    },
+    {
+      "source": "boannews",
+      "title": "[2026 웹방화벽 리포트] AI·API 공격 파고 맞서 진화하는 웹방화벽... 이제 웹 보안 지능형 플랫폼",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147883",
+      "published": "2026-12-11T12:19:28Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 글로벌금융판매 해킹…고객 보험계약 정보·설계사 주민번호·계좌정보 유출 정황",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210192",
+      "published": "2026-12-11T11:27:22Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "네슬레 해킹 공식 확인…스위스로 이전된 한국 네스프레소 고객정보는 안전한가",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210191",
+      "published": "2026-12-11T09:02:51Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "CU 고객센터 해킹으로 개인정보 497건 유출…BGF리테일, 시스템 가동 중단",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210190",
+      "published": "2026-12-11T08:45:45Z"
+    },
+    {
+      "source": "boannews",
+      "title": "마이크로소프트 닷넷 결함 ‘네메시스’ 공격 하루 새 5배로... 헌트리스 “서버 3000여 대 영향”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147926",
+      "published": "2026-12-11T08:07:00Z"
+    },
+    {
+      "source": "boannews",
+      "title": "알뜰폰 업계, KISA 모의해킹 받는다... 전수 체크리스트 점검도",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147952",
+      "published": "2026-12-11T08:05:02Z"
+    },
+    {
+      "source": "boannews",
+      "title": "항공안전기술원, ‘2026년 K-UAM 국제 콘퍼런스’ 통해 상용화 인증·인프라 협력 모색",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147951",
+      "published": "2026-12-11T06:57:16Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[긴급] MS·팔로알토·F5·지오서버 보안 취약점 발견…KISA, 보안 업데이트 권고",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210188",
+      "published": "2026-12-11T06:36:15Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "전자금융·온투업체 40곳서 해킹 등 침해사고 47건…60억원 무단이체 피해",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210186",
+      "published": "2026-12-11T06:15:22Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "개인정보 유출 신고 1,019건 급증…개인정보위, 기업·기관 긴급 보안 기술지원 가동",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210185",
+      "published": "2026-12-11T06:07:17Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "알뜰폰 잇단 해킹에 정부 긴급 대응…연내 민관 합동 모의해킹 착수",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210181",
+      "published": "2026-12-11T05:59:29Z"
+    },
     {
       "source": "boannews",
       "title": "티오리 ‘진트’ 팀, 클라우드 해킹 대회 ‘제로데이 클라우드 2026’ 최종 3위",
@@ -38,18 +122,6 @@
       "published": "2026-12-11T04:46:05Z"
     },
     {
-      "source": "dailysecu",
-      "title": "티오리 ‘진트’ 팀, 글로벌 클라우드 해킹 대회 ‘제로데이 클라우드 2026’ 3위 입상",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210168",
-      "published": "2026-12-11T04:16:03Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "랜섬웨어 조직 메타인크립터, 국내 기업 2곳 해킹 주장…총 100만 달러 요구",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210167",
-      "published": "2026-12-11T03:44:44Z"
-    },
-    {
       "source": "boannews",
       "title": "대사관 주거비·급여 보내던 시스템 멈춰... 미국 국무부, 사이버 침해 인정",
       "url": "https://www.boannews.com/news/articleView.html?idxno=147864",
@@ -68,52 +140,16 @@
       "published": "2026-12-11T02:01:16Z"
     },
     {
-      "source": "dailysecu",
-      "title": "NHN 자회사 와플랫도 해킹, AI 노인 돌봄 서비스 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210166",
-      "published": "2026-12-11T01:44:13Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "공영장례 지원단체 나눔과나눔 해킹…유족 주민번호·가족관계증명서 유출 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210165",
-      "published": "2026-12-11T01:34:03Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "일본 NHN테코러스 해킹 피해 확산…사이게임즈 데이터 유출·게임 5종 AWS 이전, 이메일 서비스도 중단",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210164",
-      "published": "2026-12-11T01:24:46Z"
-    },
-    {
       "source": "boannews",
       "title": "미국 사이버사령부 내부망 2곳 외국 세력에 뚫려... 국방부는 SW 개발 중단",
       "url": "https://www.boannews.com/news/articleView.html?idxno=147921",
       "published": "2026-12-11T01:24:35Z"
     },
     {
-      "source": "dailysecu",
-      "title": "NHN클라우드 해킹 여파 인크로스도 피해…SK텔레콤 ‘티딜’ 고객 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210163",
-      "published": "2026-12-11T01:11:29Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "엔키화이트햇, 코스닥 상장…AI 모의해킹 자동화·글로벌 시장 공략 본격화",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210162",
-      "published": "2026-12-11T01:03:44Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "숭실대, NHN클라우드 해킹 여파로 31,718명 개인정보 유출…추가 피해 조사 중",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210161",
-      "published": "2026-12-11T00:56:35Z"
-    },
-    {
-      "source": "boannews",
-      "title": "파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147871",
-      "published": "2026-12-11T00:53:07Z"
+      "source": "kisa",
+      "title": "Citrix 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73323",
+      "published": "2026-12-11"
     },
     {
       "source": "kisa",
@@ -140,45 +176,9 @@
       "published": "2026-12-11"
     },
     {
-      "source": "boannews",
-      "title": "공개형 AI도 해킹 실력 최첨단급... 영국 AISI, 키미·미토스 5 비교 시험",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147901",
-      "published": "2026-12-10T23:25:19Z"
-    },
-    {
-      "source": "boannews",
-      "title": "대법원 포털 우회 접근... 비공개 판례 데이터 유출",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147918",
-      "published": "2026-12-10T09:05:55Z"
-    },
-    {
-      "source": "boannews",
-      "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147917",
-      "published": "2026-12-10T08:37:07Z"
-    },
-    {
-      "source": "boannews",
-      "title": "정부, 국가 사이버안보 전략 수립... 국가 차원 AI 보안 모델 개발 추진",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147916",
-      "published": "2026-12-10T08:25:45Z"
-    },
-    {
-      "source": "boannews",
-      "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147913",
-      "published": "2026-12-10T07:38:07Z"
-    },
-    {
       "source": "kisa",
       "title": "Node.js 제품 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73317",
-      "published": "2026-12-10"
-    },
-    {
-      "source": "kisa",
-      "title": "Adobe 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73316",
       "published": "2026-12-10"
     }
   ]
