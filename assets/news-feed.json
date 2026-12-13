@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-12T19:42:22.721100Z",
+  "generated_at": "2026-12-13T08:36:50.368699Z",
   "articles": [
+    {
+      "source": "boannews",
+      "title": "한국정보보호학회 송년회 성료... 2027년 학회장 이정현 교수 추대",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147966",
+      "published": "2026-12-13T05:00:00Z"
+    },
+    {
+      "source": "boannews",
+      "title": "직원 사칭한 해커에 클라우드 기록 털려... 미국 텍사스 은행, 고객정보 유출에 금전 협박까지",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147899",
+      "published": "2026-12-13T03:45:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "보이저엑스, 12일 개인정보 유출 추가 공지…현금영수증 발급정보까지 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210211",
+      "published": "2026-12-13T02:49:52Z"
+    },
+    {
+      "source": "boannews",
+      "title": "결함 공개 직후 미끼 서버에 날아든 악성 요청... 이반티 ITSM 겨냥 공격 시도 포착",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147898",
+      "published": "2026-12-13T02:41:56Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "식약처, 공공데이터 API서 개인정보 118건 유출…민간 플랫폼으로까지 확산",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210210",
+      "published": "2026-12-13T01:44:05Z"
+    },
     {
       "source": "dailysecu",
       "title": "깃허브, 5월 해킹으로 복사된 내부 저장소 약 4,300개…초기 집계보다 500개 늘어",
@@ -80,18 +110,6 @@
       "published": "2026-12-12T05:18:16Z"
     },
     {
-      "source": "dailysecu",
-      "title": "웅진씽크빅 해킹 피해 확대…12일 공지서 개인정보 5,441건·교사 및 임직원 인사정보 유출 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210197",
-      "published": "2026-12-12T05:03:13Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[단독] 4만명 정보유출 사고 당하고도 내부 접근통제 부실 의혹…한국교육시설안전원 특별감사 요구",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210196",
-      "published": "2026-12-12T04:30:02Z"
-    },
-    {
       "source": "boannews",
       "title": "미국 최소 17개 주 실업급여 시스템 공격받아... 사망자 명의 신청 몰려",
       "url": "https://www.boannews.com/news/articleView.html?idxno=147924",
@@ -132,24 +150,6 @@
       "title": "마이크로소프트 닷넷 결함 ‘네메시스’ 공격 하루 새 5배로... 헌트리스 “서버 3000여 대 영향”",
       "url": "https://www.boannews.com/news/articleView.html?idxno=147926",
       "published": "2026-12-11T08:07:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "알뜰폰 업계, KISA 모의해킹 받는다... 전수 체크리스트 점검도",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147952",
-      "published": "2026-12-11T08:05:02Z"
-    },
-    {
-      "source": "boannews",
-      "title": "항공안전기술원, ‘2026년 K-UAM 국제 콘퍼런스’ 통해 상용화 인증·인프라 협력 모색",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147951",
-      "published": "2026-12-11T06:57:16Z"
-    },
-    {
-      "source": "boannews",
-      "title": "티오리 ‘진트’ 팀, 클라우드 해킹 대회 ‘제로데이 클라우드 2026’ 최종 3위",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147949",
-      "published": "2026-12-11T05:52:01Z"
     },
     {
       "source": "kisa",
