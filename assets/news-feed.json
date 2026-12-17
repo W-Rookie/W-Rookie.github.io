@@ -1,6 +1,120 @@
 {
-  "generated_at": "2026-12-16T21:06:38.180655Z",
+  "generated_at": "2026-12-17T05:55:42.646539Z",
   "articles": [
+    {
+      "source": "boannews",
+      "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148067",
+      "published": "2026-12-17T05:00:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[오픈AI 패널토론] AI 해킹 시대 생존 전략…선제적 취약점 점검부터 사이버 회복탄력성까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210305",
+      "published": "2026-12-17T04:55:33Z"
+    },
+    {
+      "source": "boannews",
+      "title": "SC제일은행 고객 정보 236명 유출... 인터넷뱅킹 부가서비스 노린 해킹",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148068",
+      "published": "2026-12-17T04:47:19Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[현장] 제이슨 권 오픈AI CSO “방어자의 시간 빠르게 줄어들고 있다…AI 사이버 방어 실전 도입 서둘러야”",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210302",
+      "published": "2026-12-17T04:33:09Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "그룹아이비, 13개국 아키라 랜섬웨어 합동 수사 지원...서버 300개 차단",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210301",
+      "published": "2026-12-17T04:28:02Z"
+    },
+    {
+      "source": "boannews",
+      "title": "성탄절 장보기 덮친 사이버 공격... 호주 울워스 온라인 쇼핑, 새해 전엔 못 연다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148060",
+      "published": "2026-12-17T04:00:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "SK쉴더스, \"올해 국내 침해사고 190건 분석...공급망·웹취약점 등 보안 기본기 흔들\"",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210299",
+      "published": "2026-12-17T03:40:20Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "나이스정보통신 해킹 여파로 공주페이 이용자 622명 카드정보 유출 의심",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210298",
+      "published": "2026-12-17T02:59:20Z"
+    },
+    {
+      "source": "boannews",
+      "title": "로그인 없이 방화벽 최고 권한 내준다... 시스코 VPN 결함, 이미 공격에 악용",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148054",
+      "published": "2026-12-17T02:30:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "나이스정보통신 해킹 여파…온통대전 카드정보 1만2259건 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210297",
+      "published": "2026-12-17T02:24:50Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "광안이앤씨 해킹 사고 발생…주민등록번호·계좌번호 등 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210296",
+      "published": "2026-12-17T01:54:59Z"
+    },
+    {
+      "source": "boannews",
+      "title": "“외부 솔루션 하나로 수십 기업 해킹 도미노”... 2026년 사고 1위 ‘공급망 침해’",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148062",
+      "published": "2026-12-17T01:49:41Z"
+    },
+    {
+      "source": "boannews",
+      "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148053",
+      "published": "2026-12-17T01:30:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "VMware Tools 인증 우회 취약점, 랜섬웨어 공격에도 악용…가상머신 보안 주의",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210294",
+      "published": "2026-12-17T00:47:37Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "8년간 숨어 있던 리눅스 커널 취약점…일반 사용자도 최고 관리자 권한 획득 가능",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210293",
+      "published": "2026-12-17T00:40:31Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "VMware v센터 인증 우회 취약점 실제 악용…공격자, 관리자 계정 만들고 서명키 탈취",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210292",
+      "published": "2026-12-17T00:28:32Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "구글, 사이버보안 AI ‘제미나이 티타늄’ 공개…48시간 만에 제로데이 100건 이상 발견",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210291",
+      "published": "2026-12-17T00:11:38Z"
+    },
+    {
+      "source": "kisa",
+      "title": "Apache 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73330",
+      "published": "2026-12-17"
+    },
+    {
+      "source": "dailysecu",
+      "title": "기업 교육 플랫폼 겟스마트 해킹…외부 클라우드 접근 키 유출로 회원정보 탈취",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210290",
+      "published": "2026-12-16T23:06:31Z"
+    },
     {
       "source": "boannews",
       "title": "MS 365 노린 피싱 도구 ‘호스타일 하버’ 발견... 비밀번호 바꿔도 재접속 우려",
@@ -32,76 +146,10 @@
       "published": "2026-12-16T06:43:23Z"
     },
     {
-      "source": "dailysecu",
-      "title": "티오리 진트(Xint), 24년간 숨어 있던 오라클 DB 치명적 제로데이 발견",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210285",
-      "published": "2026-12-16T06:36:36Z"
-    },
-    {
       "source": "boannews",
       "title": "“대학 개인정보보호는 ‘총장’ 책임”... 개인정보위, 간담회 개최",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148044",
       "published": "2026-12-16T06:36:23Z"
-    },
-    {
-      "source": "boannews",
-      "title": "스페인 결제업체 레드시스 해킹... 카드 약 50만 장 번호·보안 코드 유출 가능성",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148031",
-      "published": "2026-12-16T06:00:00Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "효성에프엠에스 해킹 여파 확산…테이블오더 업체 메뉴잇 고객정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210284",
-      "published": "2026-12-16T05:55:37Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "스마일게이트 내부 시스템 해킹…이용자 이메일·회원번호 유출 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210283",
-      "published": "2026-12-16T05:45:31Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "새 안드로이드 기기도 안심 못 한다…사전 설치 악성코드 감염 탐지 2배 이상 증가",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210279",
-      "published": "2026-12-16T04:04:16Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "잉카인터넷 ‘타키온 CDR 2.0’, GS인증 1등급 획득…문서 기반 위협 차단",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210276",
-      "published": "2026-12-16T03:47:03Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "나이스정보통신, 16일 지역화폐 카드정보 유출 의심 공지…7개 지자체 1만3516건 조사",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210272",
-      "published": "2026-12-16T03:23:31Z"
-    },
-    {
-      "source": "boannews",
-      "title": "반스앤노블 고객 이름·연락처·주문 내역 유출... 상품 후기 맡은 외부 업체 해킹",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148034",
-      "published": "2026-12-16T03:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "[이슈칼럼] 2026년 사이버 위기의 ‘혹독한 청구서’",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148036",
-      "published": "2026-12-16T02:10:01Z"
-    },
-    {
-      "source": "boannews",
-      "title": "인천국제공항보안, ERP 애플리케이션 서버 랜섬웨어에 개인정보 유출 의심",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148035",
-      "published": "2026-12-16T01:48:25Z"
-    },
-    {
-      "source": "boannews",
-      "title": "보안 기업 트렌드마이크로 해킹 피해... 日 협력사 포털 이름·이메일·비밀번호 유출",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148025",
-      "published": "2026-12-16T00:30:00Z"
     },
     {
       "source": "kisa",
@@ -114,48 +162,6 @@
       "title": "IIS NET 취약점 보안점검 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73328",
       "published": "2026-12-16"
-    },
-    {
-      "source": "dailysecu",
-      "title": "프랑스 슈퍼마켓 700곳 냉장설비 마비…EU, 이란 혁명수비대 사이버부대 제재",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210270",
-      "published": "2026-12-15T23:55:30Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "일본 트렌드마이크로, IIS 서버 침해로 파트너 포털 비밀번호 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210269",
-      "published": "2026-12-15T23:45:36Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "CJ대한통운 오네 챗봇 개인정보 유출 확인…당초 제외했던 휴대전화번호도 유출 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210268",
-      "published": "2026-12-15T23:29:34Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "솔트웨어 핏클라우드 해킹…고객사 AWS 계정 무단 접근·개인정보 유출 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210267",
-      "published": "2026-12-15T23:21:32Z"
-    },
-    {
-      "source": "boannews",
-      "title": "직원 뽑고 부서 나눈 ‘기업형’ 랜섬웨어... 13개국, 아키라 서버·도메인 300여 개 무력화",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147995",
-      "published": "2026-12-15T23:00:00Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "AI 사이버 팬데믹에 맞서는 로그프레소…\"2027년 에이전틱 XDR 완성 목표\"",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210266",
-      "published": "2026-12-15T22:42:43Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210265",
-      "published": "2026-12-15T13:39:43Z"
     },
     {
       "source": "kisa",
@@ -174,12 +180,6 @@
       "title": "최근 침해사고 급증에 따른 기업 보안점검 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73325",
       "published": "2026-12-14"
-    },
-    {
-      "source": "kisa",
-      "title": "텔레그램 Mini App 악용 계정탈취 피싱 주의 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73324",
-      "published": "2026-12-12"
     }
   ]
 }
