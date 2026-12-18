@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-18T05:27:53.696819Z",
+  "generated_at": "2026-12-18T15:03:07.225980Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "경희대 포털·인포21 개인정보 유출…주민등록번호·외국인등록번호도 유출 항목에",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210355",
+      "published": "2026-12-18T12:15:37Z"
+    },
+    {
+      "source": "boannews",
+      "title": "[배종찬의 보안 빅데이터] 협력사 해킹되면 줄줄이 무너지는 ‘연결 함정’",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148106",
+      "published": "2026-12-18T08:20:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "자이닉스 콘텐츠관리시스템 해킹…장로회신학대학교 개인정보 유출 피해",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210354",
+      "published": "2026-12-18T08:15:33Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 랜섬웨어 조직 킬린, 국내 코스닥 상장사 반도체 장비기업 해킹 주장…진위 파악 필요",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210353",
+      "published": "2026-12-18T07:14:38Z"
+    },
+    {
+      "source": "boannews",
+      "title": "[단독] 포스코이앤씨 개인정보 유출... ‘더샵’ 홈페이지 접속 불가",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148090",
+      "published": "2026-12-18T06:25:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "학원 관리 플랫폼 ‘에듀클릭’, 개인정보 유출 사고 여파로 홈페이지 축소 운영",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210352",
+      "published": "2026-12-18T06:00:57Z"
+    },
+    {
+      "source": "boannews",
+      "title": "골프존클라우드 개인정보 유출 의심... 서버 노린 해킹 공격",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148102",
+      "published": "2026-12-18T05:59:18Z"
+    },
+    {
+      "source": "boannews",
+      "title": "티머니모빌리티 PG 서비스 개인정보 유출... 암호화된 데이터",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148101",
+      "published": "2026-12-18T05:55:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "행사장비 렌탈 플랫폼 ‘한칸’ 해킹…고객정보·입점업체 정산계좌까지 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210351",
+      "published": "2026-12-18T05:54:59Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "골프존카운티·골프존클라우드 잇따라 해킹…고객 연락처·라운드 일정·동반자 정보 유출 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210350",
+      "published": "2026-12-18T05:43:51Z"
+    },
     {
       "source": "dailysecu",
       "title": "상상인플러스저축은행 해킹 피해 확대…고객 통장 비밀번호까지 유출",
@@ -68,22 +128,34 @@
       "published": "2026-12-18T02:15:18Z"
     },
     {
-      "source": "dailysecu",
-      "title": "PHP, 아파치 연동 모듈의 치명적 취약점 2건 수정…웹서버 권한으로 코드 실행 가능",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210338",
-      "published": "2026-12-18T02:06:42Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "바라쿠다 이메일 보안 장비 취약점 실제 악용…공격자가 관리자 권한 얻고 로그 삭제",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210337",
-      "published": "2026-12-18T02:02:54Z"
-    },
-    {
       "source": "boannews",
       "title": "올해 개인정보 유출 사고 3배 껑충... 정부, 침해 신고·유출 신고 드디어 통합",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148082",
       "published": "2026-12-18T01:53:49Z"
+    },
+    {
+      "source": "kisa",
+      "title": "Node.js 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73337",
+      "published": "2026-12-18"
+    },
+    {
+      "source": "kisa",
+      "title": "SonicWall 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73336",
+      "published": "2026-12-18"
+    },
+    {
+      "source": "kisa",
+      "title": "Fortinet 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73335",
+      "published": "2026-12-18"
+    },
+    {
+      "source": "kisa",
+      "title": "PHP 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73334",
+      "published": "2026-12-18"
     },
     {
       "source": "kisa",
@@ -98,30 +170,6 @@
       "published": "2026-12-18"
     },
     {
-      "source": "dailysecu",
-      "title": "콘텐츠 플랫폼 라이키, 믹스패널 해킹 여파로 이용자 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210335",
-      "published": "2026-12-17T23:43:54Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "게임사 모비릭스 해킹…임직원·게임 이용자 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210334",
-      "published": "2026-12-17T23:32:13Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "랜섬웨어보다 무서운 데이터 파괴 공격…이스라엘 기업 노린 ‘랜드리퍼’",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210332",
-      "published": "2026-12-17T14:56:37Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "미국 대형 보험사 잇따라 해킹…메트라이프·애신·올스테이트 침해사고 공개",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210331",
-      "published": "2026-12-17T14:50:20Z"
-    },
-    {
       "source": "boannews",
       "title": "보험 상담도 신규 가입도 차질 빚은 올스테이트... 원인으로 AI 사이버 공격 지목",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148056",
@@ -132,54 +180,6 @@
       "title": "해킹 포럼도 털렸다?... 경쟁 포럼서 데이터 유출 주장",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148073",
       "published": "2026-12-17T07:40:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "또 발생한 공급망 사고... 기업교육 플랫폼 ‘겟스마트’ 개인정보 유출",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148072",
-      "published": "2026-12-17T06:55:02Z"
-    },
-    {
-      "source": "boannews",
-      "title": "태블릿에 갑자기 뜬 정부의 경고창... 독일, 악성코드 감염 직접 알린다",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148059",
-      "published": "2026-12-17T06:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148067",
-      "published": "2026-12-17T05:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "SC제일은행 고객 정보 236명 유출... 인터넷뱅킹 부가서비스 노린 해킹",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148068",
-      "published": "2026-12-17T04:47:19Z"
-    },
-    {
-      "source": "kisa",
-      "title": "Cisco 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331",
-      "published": "2026-12-17"
-    },
-    {
-      "source": "kisa",
-      "title": "Apache 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73330",
-      "published": "2026-12-17"
-    },
-    {
-      "source": "kisa",
-      "title": "Oracle 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73329",
-      "published": "2026-12-16"
-    },
-    {
-      "source": "kisa",
-      "title": "IIS NET 취약점 보안점검 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73328",
-      "published": "2026-12-16"
     }
   ]
 }
