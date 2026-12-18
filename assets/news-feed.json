@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-18T15:03:07.225980Z",
+  "generated_at": "2026-12-18T20:33:17.258982Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "저축은행중앙회 광고심의시스템 해킹…회원사 임직원 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210356",
+      "published": "2026-12-18T18:17:52Z"
+    },
+    {
+      "source": "boannews",
+      "title": "동성제약, 개인정보 유출... 랜섬웨어 감염 조사하다 8개월 전 유출도 확인",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148110",
+      "published": "2026-12-18T15:46:13Z"
+    },
     {
       "source": "dailysecu",
       "title": "경희대 포털·인포21 개인정보 유출…주민등록번호·외국인등록번호도 유출 항목에",
@@ -116,12 +128,6 @@
       "published": "2026-12-18T02:26:50Z"
     },
     {
-      "source": "dailysecu",
-      "title": "부킹닷컴 본인확인 위탁사 침해…신분증 정보·인증용 이미지 노출 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210339",
-      "published": "2026-12-18T02:21:17Z"
-    },
-    {
       "source": "boannews",
       "title": "KT, 국가유공자 대상 보이스피싱 예방 및 ‘모두의 AI’ 활용 꿀팁 전수",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148089",
@@ -174,12 +180,6 @@
       "title": "보험 상담도 신규 가입도 차질 빚은 올스테이트... 원인으로 AI 사이버 공격 지목",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148056",
       "published": "2026-12-17T09:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "해킹 포럼도 털렸다?... 경쟁 포럼서 데이터 유출 주장",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148073",
-      "published": "2026-12-17T07:40:00Z"
     }
   ]
 }
