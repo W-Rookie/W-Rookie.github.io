@@ -1,6 +1,114 @@
 {
-  "generated_at": "2026-12-17T20:35:19.788444Z",
+  "generated_at": "2026-12-18T05:27:53.696819Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "상상인플러스저축은행 해킹 피해 확대…고객 통장 비밀번호까지 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210349",
+      "published": "2026-12-18T05:13:55Z"
+    },
+    {
+      "source": "boannews",
+      "title": "[2026 모바일 보안 솔루션 리포트] 업무도 인증도 스마트폰으로, “보안 투자는 왜 망설이나?”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148081",
+      "published": "2026-12-18T05:02:36Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "투라인클라우드 ‘HyperDex’, GS인증 1등급 획득...보안형 DaaS 시장 공략",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210347",
+      "published": "2026-12-18T04:23:02Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "KISIA, 일본·유럽 정보보호 규제 대응 실무 세미나 개최",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210343",
+      "published": "2026-12-18T03:56:55Z"
+    },
+    {
+      "source": "boannews",
+      "title": "[단독] 상상인플러스저축은행, 고객 개인신용정보 유출... 통장 비밀번호까지 털렸다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148100",
+      "published": "2026-12-18T03:45:34Z"
+    },
+    {
+      "source": "boannews",
+      "title": "“내부 직원이 권한 넘어 개인정보 열람”... 국립항공박물관 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148098",
+      "published": "2026-12-18T03:35:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "정부, AI 해킹 확산에 범정부 사이버보안 종합대책 발표…해커 무력화·처벌 강화·상시 능동 방어 추진",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210342",
+      "published": "2026-12-18T02:56:45Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "플레인비트, KISA 사이버보안전문단 4년 연속 우수 연구 선정…올해 최우수·우수 동시 수상",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210340",
+      "published": "2026-12-18T02:34:53Z"
+    },
+    {
+      "source": "boannews",
+      "title": "타원곡선암호 위험?... 中 연구자, 최신 GPT-6.3 아스트라 이용해 새 공격 방법 제시",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148092",
+      "published": "2026-12-18T02:26:50Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "부킹닷컴 본인확인 위탁사 침해…신분증 정보·인증용 이미지 노출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210339",
+      "published": "2026-12-18T02:21:17Z"
+    },
+    {
+      "source": "boannews",
+      "title": "KT, 국가유공자 대상 보이스피싱 예방 및 ‘모두의 AI’ 활용 꿀팁 전수",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148089",
+      "published": "2026-12-18T02:15:18Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "PHP, 아파치 연동 모듈의 치명적 취약점 2건 수정…웹서버 권한으로 코드 실행 가능",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210338",
+      "published": "2026-12-18T02:06:42Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "바라쿠다 이메일 보안 장비 취약점 실제 악용…공격자가 관리자 권한 얻고 로그 삭제",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210337",
+      "published": "2026-12-18T02:02:54Z"
+    },
+    {
+      "source": "boannews",
+      "title": "올해 개인정보 유출 사고 3배 껑충... 정부, 침해 신고·유출 신고 드디어 통합",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148082",
+      "published": "2026-12-18T01:53:49Z"
+    },
+    {
+      "source": "kisa",
+      "title": "지란지교시큐리티 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73333",
+      "published": "2026-12-18"
+    },
+    {
+      "source": "kisa",
+      "title": "Trellix 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73332",
+      "published": "2026-12-18"
+    },
+    {
+      "source": "dailysecu",
+      "title": "콘텐츠 플랫폼 라이키, 믹스패널 해킹 여파로 이용자 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210335",
+      "published": "2026-12-17T23:43:54Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "게임사 모비릭스 해킹…임직원·게임 이용자 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210334",
+      "published": "2026-12-17T23:32:13Z"
+    },
     {
       "source": "dailysecu",
       "title": "랜섬웨어보다 무서운 데이터 파괴 공격…이스라엘 기업 노린 ‘랜드리퍼’",
@@ -12,66 +120,6 @@
       "title": "미국 대형 보험사 잇따라 해킹…메트라이프·애신·올스테이트 침해사고 공개",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210331",
       "published": "2026-12-17T14:50:20Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "스위스 명품 시계 브랜드 오메가 미국 법인 해킹…고객 이름·전화번호·구매금액 유출 정황",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210330",
-      "published": "2026-12-17T14:41:15Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "SAP 넷위버 최고 위험도 취약점 실제 악용…기업 ERP 관리자 계정 탈취 위협",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210329",
-      "published": "2026-12-17T14:36:23Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "포티넷 포티웹 인증 우회 취약점 실제 악용…관리자 계정 생성·인증정보 탈취",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210328",
-      "published": "2026-12-17T14:32:40Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "MS 윈도우 서버 ‘IIS2Bleed’ 취약점 실제 공격에 악용…보안 패치 서둘러야",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210327",
-      "published": "2026-12-17T14:26:44Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "미국 법무부도 뚫렸다…AI 해킹 도구 ‘아르텍스’에 긴급통신 시스템 침해",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210326",
-      "published": "2026-12-17T14:21:50Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "KISA, 시스코 방화벽 취약점 2종 보안 업데이트 권고…실제 공격 악용 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210325",
-      "published": "2026-12-17T14:00:59Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "KISA, 아파치 톰캣 보안 취약점 17개 패치 권고…인증 우회·민감정보 노출 위험",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210324",
-      "published": "2026-12-17T13:48:49Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "금융위, 잇따른 은행권 해킹에 5대 금융지주·은행 소집…보안 대책 재점검",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210322",
-      "published": "2026-12-17T13:40:03Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "KISA·현대해상, 중소기업 해킹 예방부터 피해 보상까지 지원…사이버보험 연계",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210320",
-      "published": "2026-12-17T13:31:24Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "개인정보위, AI 해킹·양자컴퓨팅 위협 대응 강화…내년 기술개발 예산 182억원",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210319",
-      "published": "2026-12-17T13:24:26Z"
     },
     {
       "source": "boannews",
@@ -110,30 +158,6 @@
       "published": "2026-12-17T04:47:19Z"
     },
     {
-      "source": "boannews",
-      "title": "성탄절 장보기 덮친 사이버 공격... 호주 울워스 온라인 쇼핑, 새해 전엔 못 연다",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148060",
-      "published": "2026-12-17T04:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "로그인 없이 방화벽 최고 권한 내준다... 시스코 VPN 결함, 이미 공격에 악용",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148054",
-      "published": "2026-12-17T02:30:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "“외부 솔루션 하나로 수십 기업 해킹 도미노”... 2026년 사고 1위 ‘공급망 침해’",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148062",
-      "published": "2026-12-17T01:49:41Z"
-    },
-    {
-      "source": "boannews",
-      "title": "미국 법무부, 사이버 공격에 운영 중단하고 조사",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148053",
-      "published": "2026-12-17T01:30:00Z"
-    },
-    {
       "source": "kisa",
       "title": "Cisco 제품 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73331",
@@ -146,18 +170,6 @@
       "published": "2026-12-17"
     },
     {
-      "source": "boannews",
-      "title": "MS 365 노린 피싱 도구 ‘호스타일 하버’ 발견... 비밀번호 바꿔도 재접속 우려",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148029",
-      "published": "2026-12-16T08:25:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "티오리 ‘진트’ 팀, 오라클 DB서 24년 간 잠복한 치명적 취약점 발견",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148049",
-      "published": "2026-12-16T07:56:31Z"
-    },
-    {
       "source": "kisa",
       "title": "Oracle 제품 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73329",
@@ -168,18 +180,6 @@
       "title": "IIS NET 취약점 보안점검 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73328",
       "published": "2026-12-16"
-    },
-    {
-      "source": "kisa",
-      "title": "SolarWinds 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73327",
-      "published": "2026-12-14"
-    },
-    {
-      "source": "kisa",
-      "title": "Apache 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73326",
-      "published": "2026-12-14"
     }
   ]
 }
