@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-18T20:33:17.258982Z",
+  "generated_at": "2026-12-19T05:16:30.726579Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "서울대 텝스(TEPS) 홈페이지 해킹…회원 개인정보 유출, 서비스 중단",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210361",
+      "published": "2026-12-19T04:24:17Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "농협몰 해킹으로 고객 개인정보 유출…카드번호·CVC·계좌번호까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210360",
+      "published": "2026-12-19T04:04:18Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "한컴위드 해킹으로 개인정보 2만5,903건 유출…홈페이지·이메일 백업 서버 침해",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210358",
+      "published": "2026-12-19T02:15:02Z"
+    },
     {
       "source": "dailysecu",
       "title": "저축은행중앙회 광고심의시스템 해킹…회원사 임직원 개인정보 유출",
@@ -92,12 +110,6 @@
       "published": "2026-12-18T04:23:02Z"
     },
     {
-      "source": "dailysecu",
-      "title": "KISIA, 일본·유럽 정보보호 규제 대응 실무 세미나 개최",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210343",
-      "published": "2026-12-18T03:56:55Z"
-    },
-    {
       "source": "boannews",
       "title": "[단독] 상상인플러스저축은행, 고객 개인신용정보 유출... 통장 비밀번호까지 털렸다",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148100",
@@ -108,18 +120,6 @@
       "title": "“내부 직원이 권한 넘어 개인정보 열람”... 국립항공박물관 개인정보 유출",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148098",
       "published": "2026-12-18T03:35:00Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "정부, AI 해킹 확산에 범정부 사이버보안 종합대책 발표…해커 무력화·처벌 강화·상시 능동 방어 추진",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210342",
-      "published": "2026-12-18T02:56:45Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "플레인비트, KISA 사이버보안전문단 4년 연속 우수 연구 선정…올해 최우수·우수 동시 수상",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210340",
-      "published": "2026-12-18T02:34:53Z"
     },
     {
       "source": "boannews",
