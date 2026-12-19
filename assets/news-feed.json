@@ -1,6 +1,84 @@
 {
-  "generated_at": "2026-12-19T05:16:30.726579Z",
+  "generated_at": "2026-12-19T14:14:19.212401Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "미국·우크라이나 에너지시설 제어망 침해 지원한 러시아인에 징역 100개월",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210372",
+      "published": "2026-12-19T13:18:36Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "MS 익스체인지 서버 노린 ‘네메시스’ 공격…패치 나흘 뒤 랜섬웨어 배포 관측",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210371",
+      "published": "2026-12-19T13:16:22Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "딜로이트 미국 법인 급여자료 침해, 38만9,450명 영향…사회보장번호·계좌정보 포함 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210370",
+      "published": "2026-12-19T13:13:46Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "소닉월 원격접속 장비서 인증 우회 취약점…악용 시도 정황에 패치 권고",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210369",
+      "published": "2026-12-19T13:11:46Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "미국 퀘스트 다이애그노스틱스, 검사정보 침해로 환자 약 245만 명에 통지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210368",
+      "published": "2026-12-19T13:09:10Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "웹젠 ‘뮤 모나크’ 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210367",
+      "published": "2026-12-19T12:55:12Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "교보문고 학술논문 서비스 해킹…한국고고학회 등 학회 회원 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210366",
+      "published": "2026-12-19T12:32:58Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 한국수자원공사 정보유출 발표 하루 뒤…다크웹에 해커 “조달·설계 파일 20만여 개 보유” 주장",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210365",
+      "published": "2026-12-19T10:17:09Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "한국수자원공사, 1만5,602명 개인정보 유출 확인…상수도 고객 1,000명도 유출 정황",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210364",
+      "published": "2026-12-19T10:01:11Z"
+    },
+    {
+      "source": "boannews",
+      "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148112",
+      "published": "2026-12-19T08:39:43Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "개인정보위, 스마트 글래스 개인정보 보호 안내서 첫 공개…AI 안경 사생활 침해 예방",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210363",
+      "published": "2026-12-19T07:26:52Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "금감원, 금융권 해킹 일상화 경고…“고강도 실전훈련 정례화해야”",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210362",
+      "published": "2026-12-19T07:23:43Z"
+    },
+    {
+      "source": "boannews",
+      "title": "서울대 텝스(TEPS) 홈페이지 해킹... 개인정보 유출, 사이트 폐쇄",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148111",
+      "published": "2026-12-19T05:45:32Z"
+    },
     {
       "source": "dailysecu",
       "title": "서울대 텝스(TEPS) 홈페이지 해킹…회원 개인정보 유출, 서비스 중단",
@@ -8,22 +86,10 @@
       "published": "2026-12-19T04:24:17Z"
     },
     {
-      "source": "dailysecu",
-      "title": "농협몰 해킹으로 고객 개인정보 유출…카드번호·CVC·계좌번호까지",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210360",
-      "published": "2026-12-19T04:04:18Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "한컴위드 해킹으로 개인정보 2만5,903건 유출…홈페이지·이메일 백업 서버 침해",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210358",
-      "published": "2026-12-19T02:15:02Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "저축은행중앙회 광고심의시스템 해킹…회원사 임직원 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210356",
-      "published": "2026-12-18T18:17:52Z"
+      "source": "boannews",
+      "title": "투자하라더니 휴대폰 장악... 가짜 거래소가 퍼뜨린 악성코드 ‘고스트브로커’",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148087",
+      "published": "2026-12-19T01:00:00Z"
     },
     {
       "source": "boannews",
@@ -32,40 +98,16 @@
       "published": "2026-12-18T15:46:13Z"
     },
     {
-      "source": "dailysecu",
-      "title": "경희대 포털·인포21 개인정보 유출…주민등록번호·외국인등록번호도 유출 항목에",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210355",
-      "published": "2026-12-18T12:15:37Z"
-    },
-    {
       "source": "boannews",
       "title": "[배종찬의 보안 빅데이터] 협력사 해킹되면 줄줄이 무너지는 ‘연결 함정’",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148106",
       "published": "2026-12-18T08:20:00Z"
     },
     {
-      "source": "dailysecu",
-      "title": "자이닉스 콘텐츠관리시스템 해킹…장로회신학대학교 개인정보 유출 피해",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210354",
-      "published": "2026-12-18T08:15:33Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[단독] 랜섬웨어 조직 킬린, 국내 코스닥 상장사 반도체 장비기업 해킹 주장…진위 파악 필요",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210353",
-      "published": "2026-12-18T07:14:38Z"
-    },
-    {
       "source": "boannews",
       "title": "[단독] 포스코이앤씨 개인정보 유출... ‘더샵’ 홈페이지 접속 불가",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148090",
       "published": "2026-12-18T06:25:00Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "학원 관리 플랫폼 ‘에듀클릭’, 개인정보 유출 사고 여파로 홈페이지 축소 운영",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210352",
-      "published": "2026-12-18T06:00:57Z"
     },
     {
       "source": "boannews",
@@ -80,34 +122,10 @@
       "published": "2026-12-18T05:55:00Z"
     },
     {
-      "source": "dailysecu",
-      "title": "행사장비 렌탈 플랫폼 ‘한칸’ 해킹…고객정보·입점업체 정산계좌까지 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210351",
-      "published": "2026-12-18T05:54:59Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "골프존카운티·골프존클라우드 잇따라 해킹…고객 연락처·라운드 일정·동반자 정보 유출 우려",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210350",
-      "published": "2026-12-18T05:43:51Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "상상인플러스저축은행 해킹 피해 확대…고객 통장 비밀번호까지 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210349",
-      "published": "2026-12-18T05:13:55Z"
-    },
-    {
       "source": "boannews",
       "title": "[2026 모바일 보안 솔루션 리포트] 업무도 인증도 스마트폰으로, “보안 투자는 왜 망설이나?”",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148081",
       "published": "2026-12-18T05:02:36Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "투라인클라우드 ‘HyperDex’, GS인증 1등급 획득...보안형 DaaS 시장 공략",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210347",
-      "published": "2026-12-18T04:23:02Z"
     },
     {
       "source": "boannews",
@@ -126,18 +144,6 @@
       "title": "타원곡선암호 위험?... 中 연구자, 최신 GPT-6.3 아스트라 이용해 새 공격 방법 제시",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148092",
       "published": "2026-12-18T02:26:50Z"
-    },
-    {
-      "source": "boannews",
-      "title": "KT, 국가유공자 대상 보이스피싱 예방 및 ‘모두의 AI’ 활용 꿀팁 전수",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148089",
-      "published": "2026-12-18T02:15:18Z"
-    },
-    {
-      "source": "boannews",
-      "title": "올해 개인정보 유출 사고 3배 껑충... 정부, 침해 신고·유출 신고 드디어 통합",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148082",
-      "published": "2026-12-18T01:53:49Z"
     },
     {
       "source": "kisa",
@@ -174,12 +180,6 @@
       "title": "Trellix 제품 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73332",
       "published": "2026-12-18"
-    },
-    {
-      "source": "boannews",
-      "title": "보험 상담도 신규 가입도 차질 빚은 올스테이트... 원인으로 AI 사이버 공격 지목",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148056",
-      "published": "2026-12-17T09:00:00Z"
     }
   ]
 }
