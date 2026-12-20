@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-20T05:06:23.180880Z",
+  "generated_at": "2026-12-20T14:35:03.269162Z",
   "articles": [
+    {
+      "source": "boannews",
+      "title": "한수원, 시스템 침해로 임직원 1만7000명 정보 유출... 전자조달 시스템 인증 취약점 노려",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148117",
+      "published": "2026-12-20T11:05:12Z"
+    },
+    {
+      "source": "boannews",
+      "title": "보름 사이에 수정 공지 6번... 웅진씽크빅 개인정보 유출 어디까지?",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148115",
+      "published": "2026-12-20T07:28:42Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "라이트LLM 프록시 취약점 5건 공개…AI 서비스 접속 키 노출 위험",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210384",
+      "published": "2026-12-20T05:54:20Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210382",
+      "published": "2026-12-20T05:22:58Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "일본 도쿄전력 위탁 법률사무소 해킹…핵물질 방호 조사 대상자 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210381",
+      "published": "2026-12-20T05:16:37Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "일본 가전유통 대기업 노지마 해킹…고객정보 최대 1,848만건 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210380",
+      "published": "2026-12-20T05:10:38Z"
+    },
     {
       "source": "dailysecu",
       "title": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출",
@@ -56,30 +92,6 @@
       "published": "2026-12-19T13:18:36Z"
     },
     {
-      "source": "dailysecu",
-      "title": "MS 익스체인지 서버 노린 ‘네메시스’ 공격…패치 나흘 뒤 랜섬웨어 배포 관측",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210371",
-      "published": "2026-12-19T13:16:22Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "딜로이트 미국 법인 급여자료 침해, 38만9,450명 영향…사회보장번호·계좌정보 포함 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210370",
-      "published": "2026-12-19T13:13:46Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "소닉월 원격접속 장비서 인증 우회 취약점…악용 시도 정황에 패치 권고",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210369",
-      "published": "2026-12-19T13:11:46Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "미국 퀘스트 다이애그노스틱스, 검사정보 침해로 환자 약 245만 명에 통지",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210368",
-      "published": "2026-12-19T13:09:10Z"
-    },
-    {
       "source": "boannews",
       "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148112",
@@ -132,18 +144,6 @@
       "title": "[2026 모바일 보안 솔루션 리포트] 업무도 인증도 스마트폰으로, “보안 투자는 왜 망설이나?”",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148081",
       "published": "2026-12-18T05:02:36Z"
-    },
-    {
-      "source": "boannews",
-      "title": "[단독] 상상인플러스저축은행, 고객 개인신용정보 유출... 통장 비밀번호까지 털렸다",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148100",
-      "published": "2026-12-18T03:45:34Z"
-    },
-    {
-      "source": "boannews",
-      "title": "“내부 직원이 권한 넘어 개인정보 열람”... 국립항공박물관 개인정보 유출",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148098",
-      "published": "2026-12-18T03:35:00Z"
     },
     {
       "source": "kisa",
