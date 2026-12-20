@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-19T23:04:18.876868Z",
+  "generated_at": "2026-12-20T05:06:23.180880Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "일본 돈키호테 그룹 전자결제 서비스 해킹…고객정보 약 75만건 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210379",
+      "published": "2026-12-20T04:57:04Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "팬박스 해킹…기존 회원 전원 개인정보 유출 대상, 관리자 평문 비밀번호까지 노출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210378",
+      "published": "2026-12-20T04:36:41Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "NHN클라우드, 해킹 사고 공지 정정…GPU 취약점 내용 삭제·고객사 개인정보 유출 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210377",
+      "published": "2026-12-20T04:27:10Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "님블바이츠 ‘슈퍼비’ 게임 서버 해킹…암호화폐 지갑 주소·채팅·결제정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210376",
+      "published": "2026-12-20T04:08:40Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "탈잉, 외부 서비스 해킹으로 회원 101명 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210375",
+      "published": "2026-12-20T04:04:56Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "웅진씽크빅 해킹 피해 또 확대…암호화된 주민등록번호·계좌정보까지 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210374",
+      "published": "2026-12-20T03:56:57Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "한국경제신문 영문 플랫폼 ‘KED Global’ 해킹…회원·뉴스레터 구독자 개인정보 약 4만9천건 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210373",
+      "published": "2026-12-20T03:51:07Z"
+    },
+    {
+      "source": "boannews",
+      "title": "대기업도 사이버 침해 피해 폭증... 이달 신고 작년보다 9.7배 늘어",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148113",
+      "published": "2026-12-20T01:09:29Z"
+    },
     {
       "source": "dailysecu",
       "title": "미국·우크라이나 에너지시설 제어망 침해 지원한 러시아인에 징역 100개월",
@@ -32,58 +80,16 @@
       "published": "2026-12-19T13:09:10Z"
     },
     {
-      "source": "dailysecu",
-      "title": "웹젠 ‘뮤 모나크’ 운영관리 서버 해킹 의심…고객 개인정보 유출 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210367",
-      "published": "2026-12-19T12:55:12Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "교보문고 학술논문 서비스 해킹…한국고고학회 등 학회 회원 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210366",
-      "published": "2026-12-19T12:32:58Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[단독] 한국수자원공사 정보유출 발표 하루 뒤…다크웹에 해커 “조달·설계 파일 20만여 개 보유” 주장",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210365",
-      "published": "2026-12-19T10:17:09Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "한국수자원공사, 1만5,602명 개인정보 유출 확인…상수도 고객 1,000명도 유출 정황",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210364",
-      "published": "2026-12-19T10:01:11Z"
-    },
-    {
       "source": "boannews",
       "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148112",
       "published": "2026-12-19T08:39:43Z"
     },
     {
-      "source": "dailysecu",
-      "title": "개인정보위, 스마트 글래스 개인정보 보호 안내서 첫 공개…AI 안경 사생활 침해 예방",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210363",
-      "published": "2026-12-19T07:26:52Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "금감원, 금융권 해킹 일상화 경고…“고강도 실전훈련 정례화해야”",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210362",
-      "published": "2026-12-19T07:23:43Z"
-    },
-    {
       "source": "boannews",
       "title": "서울대 텝스(TEPS) 홈페이지 해킹... 개인정보 유출, 사이트 폐쇄",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148111",
       "published": "2026-12-19T05:45:32Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "서울대 텝스(TEPS) 홈페이지 해킹…회원 개인정보 유출, 서비스 중단",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210361",
-      "published": "2026-12-19T04:24:17Z"
     },
     {
       "source": "boannews",
@@ -138,12 +144,6 @@
       "title": "“내부 직원이 권한 넘어 개인정보 열람”... 국립항공박물관 개인정보 유출",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148098",
       "published": "2026-12-18T03:35:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "타원곡선암호 위험?... 中 연구자, 최신 GPT-6.3 아스트라 이용해 새 공격 방법 제시",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148092",
-      "published": "2026-12-18T02:26:50Z"
     },
     {
       "source": "kisa",
