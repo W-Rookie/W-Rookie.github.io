@@ -1,113 +1,149 @@
 {
-  "generated_at": "2026-12-23T00:30:47.981974Z",
+  "generated_at": "2026-12-23T11:31:23.634809Z",
   "articles": [
     {
       "source": "dailysecu",
-      "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210447",
-      "published": "2026-12-22T16:34:11Z"
+      "title": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210470",
+      "published": "2026-12-23T11:20:08Z"
     },
     {
       "source": "dailysecu",
-      "title": "외국어 학습 플랫폼 ‘마이풀’ 해킹…회원 개인정보·비밀번호·로그인 토큰 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210446",
-      "published": "2026-12-22T16:31:22Z"
+      "title": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210469",
+      "published": "2026-12-23T10:56:26Z"
+    },
+    {
+      "source": "boannews",
+      "title": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148206",
+      "published": "2026-12-23T08:15:37Z"
+    },
+    {
+      "source": "boannews",
+      "title": "내년 3월 SSL 인증서 대격변... 한국전자인증 “자동화 솔루션 ‘오토CLM으’로 푼다”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148205",
+      "published": "2026-12-23T07:56:01Z"
     },
     {
       "source": "dailysecu",
-      "title": "SPC 계열 섹타나인, 개인정보 추가 유출 확인…주민등록번호·계좌번호·카드정보까지",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210444",
-      "published": "2026-12-22T11:06:30Z"
+      "title": "한국전자인증, SSL 인증서 유효기간 100일 시대 대응…인증서 자동화 솔루션 공급 확대",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210468",
+      "published": "2026-12-23T07:53:22Z"
+    },
+    {
+      "source": "boannews",
+      "title": "누리랩, AI 에이전트 노린 악성 AI 스킬 2건 독자 분석 결과 공개",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148204",
+      "published": "2026-12-23T07:53:07Z"
     },
     {
       "source": "dailysecu",
-      "title": "AI 기업 업스테이지, 개발자 콘솔 이용자 개인정보·결제정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210443",
-      "published": "2026-12-22T10:53:55Z"
+      "title": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210467",
+      "published": "2026-12-23T07:48:54Z"
     },
     {
       "source": "dailysecu",
-      "title": "글로벌 사모펀드 운용사 아디안 해킹…한국 고객 개인정보 유출 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210442",
-      "published": "2026-12-22T10:38:59Z"
+      "title": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210466",
+      "published": "2026-12-23T07:46:13Z"
     },
     {
       "source": "dailysecu",
-      "title": "스위스 롤렉스 본사 해킹…한국 고객도 개인정보 유출 피해",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210441",
-      "published": "2026-12-22T10:32:22Z"
+      "title": "시큐브, AI 기반 안티랜섬웨어 솔루션 ‘rGRIFFIN 3.0’ 보안기능확인서 획득",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210465",
+      "published": "2026-12-23T07:41:44Z"
+    },
+    {
+      "source": "boannews",
+      "title": "한국신용카드결제 정산 시스템 침해... 결제 관련 정보 등 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148203",
+      "published": "2026-12-23T07:27:49Z"
+    },
+    {
+      "source": "boannews",
+      "title": "모의 공격 85%가 차단망 통과... METR “앤트로픽 AI 에이전트, 감시 무력화할 수도”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148193",
+      "published": "2026-12-23T07:05:00Z"
     },
     {
       "source": "dailysecu",
-      "title": "국립국제교육원 해킹…한국유학종합시스템 회원 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210440",
-      "published": "2026-12-22T10:20:35Z"
+      "title": "타이거팀, AI 소스코드 보안 점검 ‘VARO_CODE v4’ 성능 개선…취약점 탐지율 96.3% 기록",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210463",
+      "published": "2026-12-23T05:33:08Z"
+    },
+    {
+      "source": "boannews",
+      "title": "실버폭스발 텔레그램 피싱 기승... 원격접근 트로이목마 심어",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148200",
+      "published": "2026-12-23T05:25:20Z"
+    },
+    {
+      "source": "boannews",
+      "title": "AI스페라, ISO 27001 인증 취득... 해외 사업 보안 요건 충족 기대",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148199",
+      "published": "2026-12-23T05:16:59Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "미·유럽 방산 공급사 130여 곳, AI 활용 공격 표적에…항공업체 서버서 명령 실행 흔적",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210462",
+      "published": "2026-12-23T03:57:23Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "W3C, HTML 검사 서버 통해 내부망 침해…전체 계정 비밀번호 초기화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210461",
+      "published": "2026-12-23T03:13:21Z"
+    },
+    {
+      "source": "boannews",
+      "title": "韓 정보보호 산업, 연매출 첫 20조원 돌파... 반도체값 급등에 수출은 타격",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148194",
+      "published": "2026-12-23T03:00:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "AI스페라, ISO 27001 인증 획득…30개국 글로벌 보안시장 공략 가속",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210456",
+      "published": "2026-12-23T02:47:16Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "스마트카라, A/S 관리시스템 해킹으로 고객정보 유출…기존 시스템 폐쇄 결정",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210454",
+      "published": "2026-12-23T02:35:35Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "교보문고 학회 홈페이지 해킹 여파…한국외국어교육학회도 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210453",
+      "published": "2026-12-23T02:30:41Z"
+    },
+    {
+      "source": "boannews",
+      "title": "[카드뉴스] \"비행기는 멀쩡한데 116편 결항?\"… 해킹 아닌 '단일 IT 시스템 오류'가 부른 일본항공 대란",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148196",
+      "published": "2026-12-23T01:32:54Z"
+    },
+    {
+      "source": "boannews",
+      "title": "스페인 교통총국 사이버 공격에 ‘miDGT’ 앱·민원 포털 멈춰",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148157",
+      "published": "2026-12-23T01:28:29Z"
+    },
+    {
+      "source": "boannews",
+      "title": "갓루트, 공격자 관점 보안 운영으로 글로벌 시장 접점 넓혀",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148186",
+      "published": "2026-12-23T00:55:49Z"
     },
     {
       "source": "boannews",
       "title": "명품 시계 롤렉스, 국내 고객 개인정보 유출... 본사 시스템 무단 접근",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148181",
       "published": "2026-12-22T08:52:57Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "현대차증권 해킹…고객 1만9225명 개인정보 유출, 계좌번호·암호화된 계좌 비밀번호 포함",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210439",
-      "published": "2026-12-22T07:02:40Z"
-    },
-    {
-      "source": "boannews",
-      "title": "2027년 공공 SW·ICT 장비 수요 7조3000억원... 정보보호 1조원 돌파",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148174",
-      "published": "2026-12-22T06:20:15Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "과기정통부, 정보보호 공시 고시 개정 추진…공공기관 검증 예외 근거 마련·심의위원회 기능 확대",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210437",
-      "published": "2026-12-22T06:12:40Z"
-    },
-    {
-      "source": "boannews",
-      "title": "“모두의 해킹 시대, 보안 실패 아닌 재난”... 이상근 교수, 고대票 취약점 탐지 툴 소개",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148173",
-      "published": "2026-12-22T06:00:00Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "애플, 아이폰 제로데이 긴급 패치…특정 개인 겨냥한 정교한 해킹에 악용 의심",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210435",
-      "published": "2026-12-22T05:59:29Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "대기업 해킹 신고 9.7배 급증…황정아 의원, ‘AI 화이트해커 제도화법’ 대표발의",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210433",
-      "published": "2026-12-22T04:38:56Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "아파치 트래픽 서버, 취약점 39건 수정…접근 통제 우회 등 2건은 CVSS 10점",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210432",
-      "published": "2026-12-22T03:46:37Z"
-    },
-    {
-      "source": "boannews",
-      "title": "공격 확인 12시간→3분... KISA, C-TAS 우수 사례집 첫 발간",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148159",
-      "published": "2026-12-22T03:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "사이버 공격 대응 전 과정 훈련... 그룹아이비, AI 기반 ‘사이버 대응 준비 플랫폼’ 출시",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148156",
-      "published": "2026-12-22T00:55:38Z"
-    },
-    {
-      "source": "boannews",
-      "title": "S2W-한국MS, 금융권 AI 취약점 대응 사업 협력 본격화",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148153",
-      "published": "2026-12-22T00:29:23Z"
     },
     {
       "source": "kisa",
@@ -120,36 +156,6 @@
       "title": "Keycloak 제품 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73342",
       "published": "2026-12-22"
-    },
-    {
-      "source": "boannews",
-      "title": "‘네메스IIS’ 취약점 공격 국내 확산... 한미약품 등 20여 기업·기관·언론사까지",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148151",
-      "published": "2026-12-21T23:15:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "한전 해킹한 해커, 한국수자원공사 내부 데이터 탈취 주장",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148136",
-      "published": "2026-12-21T08:36:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "카스퍼스키 “’네메스IIS‘ 취약점 공개 후 하루 만에 1000개 기업 공격 당했다”",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148145",
-      "published": "2026-12-21T07:45:54Z"
-    },
-    {
-      "source": "boannews",
-      "title": "포티넷, 오픈AI·아르텍스 공격 실험... 네트워크 행위 연결이 관건",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148144",
-      "published": "2026-12-21T07:35:55Z"
-    },
-    {
-      "source": "boannews",
-      "title": "공공 개인정보 유출 61%가 ‘업무과실’... 개인정보위, 50개 기관에 ‘긴급체계’ 주문",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148138",
-      "published": "2026-12-21T06:24:32Z"
     },
     {
       "source": "kisa",
@@ -173,12 +179,6 @@
       "source": "kisa",
       "title": "SonicWall 제품 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73336",
-      "published": "2026-12-18"
-    },
-    {
-      "source": "kisa",
-      "title": "Fortinet 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73335",
       "published": "2026-12-18"
     }
   ]
