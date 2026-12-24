@@ -1,6 +1,48 @@
 {
-  "generated_at": "2026-12-24T11:31:27.029572Z",
+  "generated_at": "2026-12-24T18:46:29.667589Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
+      "published": "2026-12-24T18:05:41Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210493",
+      "published": "2026-12-24T17:53:53Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210492",
+      "published": "2026-12-24T17:51:41Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "극동대, 개인정보 추가 유출 정황…주민등록번호 포함 입시·생활관 자료 11만여 건",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210491",
+      "published": "2026-12-24T17:44:22Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출…부산교통공사도 모바일앱 뚫려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
+      "published": "2026-12-24T15:13:04Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "일본 호텔 체인 토요코인, 호텔 위탁 시스템 해킹…629개 시설 영향, 한국 여행객도 피해 우려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210489",
+      "published": "2026-12-24T14:26:44Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 국민체육진흥공단 사이버 침해 정황…외부 인력 모집 공고에 서버 65대 보안 위협 명시",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210488",
+      "published": "2026-12-24T14:20:01Z"
+    },
     {
       "source": "boannews",
       "title": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
@@ -50,12 +92,6 @@
       "published": "2026-12-24T05:51:14Z"
     },
     {
-      "source": "dailysecu",
-      "title": "대웅제약 그룹사 아이디에스앤트러스트 ERP 시스템 침해…임직원·협력사 개인정보 유출 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210474",
-      "published": "2026-12-24T04:36:01Z"
-    },
-    {
       "source": "boannews",
       "title": "영국 집권 노동당 데이터 침해... 당원·지지자 개인정보 일부 무단 접근",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148191",
@@ -66,12 +102,6 @@
       "title": "AI 학습 ‘콴다’ 11만5000여명 개인정보 추가 유출",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148230",
       "published": "2026-12-24T04:23:35Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "은행연합회 해킹…대출모집인 5만9천여 명 개인정보 유출, 주민등록번호까지",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210473",
-      "published": "2026-12-24T04:18:50Z"
     },
     {
       "source": "boannews",
@@ -122,40 +152,10 @@
       "published": "2026-12-24"
     },
     {
-      "source": "dailysecu",
-      "title": "[김승주 교수 칼럼] 각국의 사이버 위기 대비 권고, 국가 붕괴가 아닌 일시적 마비에 대비하라는 것",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210471",
-      "published": "2026-12-23T23:43:49Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "효성에프엠에스 해킹 여파…국가아동권리보장원 후원금 결제 시스템도 영향 여부 확인해야",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210470",
-      "published": "2026-12-23T11:20:08Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210469",
-      "published": "2026-12-23T10:56:26Z"
-    },
-    {
       "source": "boannews",
       "title": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148206",
       "published": "2026-12-23T08:15:37Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "한국전자인증, SSL 인증서 유효기간 100일 시대 대응…인증서 자동화 솔루션 공급 확대",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210468",
-      "published": "2026-12-23T07:53:22Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "누리랩, 개발 가이드로 위장한 악성 AI 스킬 2건 분석…AI 에이전트 통한 정보탈취 시도 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210467",
-      "published": "2026-12-23T07:48:54Z"
     },
     {
       "source": "kisa",
