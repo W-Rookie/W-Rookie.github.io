@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-25T00:17:02.250475Z",
+  "generated_at": "2026-12-25T06:28:11.216221Z",
   "articles": [
+    {
+      "source": "boannews",
+      "title": "연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148242",
+      "published": "2026-12-25T06:01:53Z"
+    },
+    {
+      "source": "boannews",
+      "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148164",
+      "published": "2026-12-25T05:30:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210495",
+      "published": "2026-12-25T05:24:37Z"
+    },
+    {
+      "source": "boannews",
+      "title": "서울대병원, 외부 결제 수탁업체 개인정보 유출 사고... 환자번호·카드정보 일부 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148241",
+      "published": "2026-12-25T02:46:55Z"
+    },
+    {
+      "source": "boannews",
+      "title": "AI 자동화 공격에 당한 이반티 ITSM 클라우드, 복구 시점 아직 못 잡아",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148210",
+      "published": "2026-12-25T02:43:32Z"
+    },
+    {
+      "source": "boannews",
+      "title": "원격 코드를 메모리에서 곧장 실행... 마이크로소프트, 러시아 시크릿 블리자드 계열 백도어 해부",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147972",
+      "published": "2026-12-24T23:10:00Z"
+    },
     {
       "source": "dailysecu",
       "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지",
@@ -86,12 +122,6 @@
       "published": "2026-12-24T06:36:27Z"
     },
     {
-      "source": "dailysecu",
-      "title": "지슨, 무선백도어 해킹 탐지 시스템 나라장터 첫 등록…공공 보안시장 확대",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210475",
-      "published": "2026-12-24T05:51:14Z"
-    },
-    {
       "source": "boannews",
       "title": "영국 집권 노동당 데이터 침해... 당원·지지자 개인정보 일부 무단 접근",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148191",
@@ -116,30 +146,6 @@
       "published": "2026-12-24T02:30:36Z"
     },
     {
-      "source": "boannews",
-      "title": "왓챠, 694명 개인정보 유출... ‘크리덴셜 스터핑’에 회원 계정 무단 접속도",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148226",
-      "published": "2026-12-24T02:21:46Z"
-    },
-    {
-      "source": "boannews",
-      "title": "API 권한 인증 미흡... 델인터내셔널 6억3400만원 과징금",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148224",
-      "published": "2026-12-24T01:42:19Z"
-    },
-    {
-      "source": "boannews",
-      "title": "홈플러스, 8700명 임직원 개인정보 유출",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148221",
-      "published": "2026-12-24T01:16:13Z"
-    },
-    {
-      "source": "boannews",
-      "title": "이반티 “ITSM 고객 자격증명 모두 바꿔야”... 마이크로소프트 “AI 공격 도구로 자동화”",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148187",
-      "published": "2026-12-24T00:37:00Z"
-    },
-    {
       "source": "kisa",
       "title": "연말연시·설 연휴 기간 사이버공격 대비 주의사항",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73345",
@@ -150,12 +156,6 @@
       "title": "ServiceNow 제품 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73344",
       "published": "2026-12-24"
-    },
-    {
-      "source": "boannews",
-      "title": "개인정보 유출 뒤 맞춤형 사기 비상... 피싱·대출 피해 5만건 돌파 눈앞",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148206",
-      "published": "2026-12-23T08:15:37Z"
     },
     {
       "source": "kisa",
