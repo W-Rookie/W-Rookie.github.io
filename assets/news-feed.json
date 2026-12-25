@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-25T06:28:11.216221Z",
+  "generated_at": "2026-12-25T15:45:06.126413Z",
   "articles": [
+    {
+      "source": "boannews",
+      "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148245",
+      "published": "2026-12-25T13:41:43Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
+      "published": "2026-12-25T08:26:33Z"
+    },
+    {
+      "source": "boannews",
+      "title": "연말연시 사이버위협 비상... 청와대 국가안보실, 민·관·군 대응태세 점검",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148244",
+      "published": "2026-12-25T06:46:53Z"
+    },
+    {
+      "source": "boannews",
+      "title": "관세청 여행자 휴대품 세관신고 웹, AI 해킹으로 털렸나? 약 86만명 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148243",
+      "published": "2026-12-25T06:27:49Z"
+    },
     {
       "source": "boannews",
       "title": "연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’",
@@ -75,7 +99,7 @@
     },
     {
       "source": "dailysecu",
-      "title": "[단독] 국민체육진흥공단 사이버 침해 정황…외부 인력 모집 공고에 서버 65대 보안 위협 명시",
+      "title": "국민체육진흥공단 명시된 침해 대응 인력 모집 공고…작성 기업 “실제 침해사고 아닌 대응 훈련 후속 조치\" 해명”",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210488",
       "published": "2026-12-24T14:20:01Z"
     },
@@ -116,34 +140,10 @@
       "published": "2026-12-24T06:40:57Z"
     },
     {
-      "source": "dailysecu",
-      "title": "미 오마하·더글러스카운티, 공동 행정망 랜섬웨어 피해…자료 탈취 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210481",
-      "published": "2026-12-24T06:36:27Z"
-    },
-    {
       "source": "boannews",
       "title": "영국 집권 노동당 데이터 침해... 당원·지지자 개인정보 일부 무단 접근",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148191",
       "published": "2026-12-24T04:30:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "AI 학습 ‘콴다’ 11만5000여명 개인정보 추가 유출",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148230",
-      "published": "2026-12-24T04:23:35Z"
-    },
-    {
-      "source": "boannews",
-      "title": "제조 플랫폼과 정보보호의 만남... KISIA-KAMPA, 제조보안 생태계 조성 협력",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148228",
-      "published": "2026-12-24T03:46:36Z"
-    },
-    {
-      "source": "boannews",
-      "title": "은행연합회도 뚫려... 대출모집인 5만9000명 개인정보 유출",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148227",
-      "published": "2026-12-24T02:30:36Z"
     },
     {
       "source": "kisa",
