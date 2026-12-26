@@ -1,29 +1,95 @@
 {
-  "generated_at": "2026-12-26T05:57:19.696629Z",
+  "generated_at": "2026-12-26T14:55:35.799244Z",
   "articles": [
     {
       "source": "dailysecu",
-      "title": "[단독 후속-2] 네이버클라우드 해킹 이후 연세대도 침해사고…대학 90여 곳 LMS 구축, 기간계 클라우드 보안 실태 조사 시급",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210499",
-      "published": "2026-12-26T04:49:42Z"
+      "title": "2027년 사이버보안 대전환…AI 자율성 통제·비인간 신원 보호·양자내성암호가 핵심",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210513",
+      "published": "2026-12-26T13:44:52Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "SANS 전문가가 전망한 2027년 사이버보안 7대 변화…“AI 해킹 속도에 맞춰 방어체계 재설계해야”",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210511",
+      "published": "2026-12-26T12:17:33Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "캐나다 정부, 2027~2028 사이버 위협 전망…AI 자율형 해킹·국가 핵심 인프라 침투 경고",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210510",
+      "published": "2026-12-26T11:59:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "카시오, 상품 후기 위탁사 침해로 고객정보 135만여 건 유출 가능성…일본·미국·영국 온라인몰 영향",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210509",
+      "published": "2026-12-26T11:16:58Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "일본 스미토모생명 위탁 시스템 침해…회원 2만9,000명 정보 유출, 9,000명 포인트 무단 교환",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210508",
+      "published": "2026-12-26T11:12:37Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "DB 관리도구 어드미너, 로그인 전 서버 코드 실행 취약점 수정…CVSS 9.8",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210507",
+      "published": "2026-12-26T11:08:51Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "일본 정부 전자민원 시스템 침해…미제출 신청서 등 약 30만 명 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210505",
+      "published": "2026-12-26T10:19:27Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "안드로이드 TV박스 노린 봇넷…공격자 서버에서 83개국·지역 IP 2,720개 발견",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210504",
+      "published": "2026-12-26T10:08:11Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "주식교육 플랫폼 ‘나주다 스쿨’ 해킹…회원 7,017명 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210503",
+      "published": "2026-12-26T09:07:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "중원대학교 학사시스템 해킹…주민등록번호·계좌번호·보호자 정보 유출 추정",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210502",
+      "published": "2026-12-26T09:03:57Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹에 악성 해외 IP 차단 요청",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210501",
+      "published": "2026-12-26T09:00:33Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 카카오 자회사 디케이테크인 또 해킹…스마트민원행정·마을방송 관리자 비밀번호 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210500",
+      "published": "2026-12-26T08:54:23Z"
+    },
+    {
+      "source": "boannews",
+      "title": "北 연계 해커, 사회공학 공격에 AI 활용... 4억달러 넘는 가상화폐 탈취했다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148250",
+      "published": "2026-12-26T07:46:19Z"
+    },
+    {
+      "source": "boannews",
+      "title": "GIST AI 플랫폼 해킹... 회원 329명 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148249",
+      "published": "2026-12-26T06:10:12Z"
     },
     {
       "source": "boannews",
       "title": "美 국방부, ‘AI 사이버전’ 대비 본격화... 실시간 위협 탐지·대응 추진",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148248",
       "published": "2026-12-26T04:04:09Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[단독 후속-1] 네이버클라우드 해킹 이후 민간·금융·공공 전체 고객 임시 인증키 비활성화…계정관리 API 긴급 제한",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210498",
-      "published": "2026-12-26T03:16:18Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "광주과학기술원 AI 플랫폼 해킹…이용자 329명 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210497",
-      "published": "2026-12-26T01:39:48Z"
     },
     {
       "source": "boannews",
@@ -42,12 +108,6 @@
       "title": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148245",
       "published": "2026-12-25T13:41:43Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[단독] 네이버클라우드, 12월 22일 사이버 침해사고 발생…KISA 조사 착수",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
-      "published": "2026-12-25T08:26:33Z"
     },
     {
       "source": "boannews",
@@ -74,12 +134,6 @@
       "published": "2026-12-25T05:30:00Z"
     },
     {
-      "source": "dailysecu",
-      "title": "[긴급] 연세대, 두 달 만에 또 해킹…랜섬웨어 공격 추정, 홈페이지·학사정보시스템 접속 불가",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210495",
-      "published": "2026-12-25T05:24:37Z"
-    },
-    {
       "source": "boannews",
       "title": "서울대병원, 외부 결제 수탁업체 개인정보 유출 사고... 환자번호·카드정보 일부 유출",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148241",
@@ -90,60 +144,6 @@
       "title": "AI 자동화 공격에 당한 이반티 ITSM 클라우드, 복구 시점 아직 못 잡아",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148210",
       "published": "2026-12-25T02:43:32Z"
-    },
-    {
-      "source": "boannews",
-      "title": "원격 코드를 메모리에서 곧장 실행... 마이크로소프트, 러시아 시크릿 블리자드 계열 백도어 해부",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=147972",
-      "published": "2026-12-24T23:10:00Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공식 확인…이력서·AI 직무역량검사 결과까지",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
-      "published": "2026-12-24T18:05:41Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210493",
-      "published": "2026-12-24T17:53:53Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "대원엔터테인먼트 채널J, 관리자 페이지 45시간 노출…회원 개인정보 유출 우려",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210492",
-      "published": "2026-12-24T17:51:41Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "극동대, 개인정보 추가 유출 정황…주민등록번호 포함 입시·생활관 자료 11만여 건",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210491",
-      "published": "2026-12-24T17:44:22Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "서울대병원, 결제 위탁업체 해킹으로 환자정보 유출…부산교통공사도 모바일앱 뚫려",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
-      "published": "2026-12-24T15:13:04Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "일본 호텔 체인 토요코인, 호텔 위탁 시스템 해킹…629개 시설 영향, 한국 여행객도 피해 우려",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210489",
-      "published": "2026-12-24T14:26:44Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "국민체육진흥공단 명시된 침해 대응 인력 모집 공고…작성 기업 “실제 침해사고 아닌 대응 훈련 후속 조치\" 해명”",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210488",
-      "published": "2026-12-24T14:20:01Z"
-    },
-    {
-      "source": "boannews",
-      "title": "랜섬웨어 ‘건라’, 커리어넷 내부 데이터 공개... 개인 회원 정보 포함",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148240",
-      "published": "2026-12-24T08:37:32Z"
     },
     {
       "source": "kisa",
