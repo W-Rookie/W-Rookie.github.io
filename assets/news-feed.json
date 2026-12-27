@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-26T23:41:36.749866Z",
+  "generated_at": "2026-12-27T05:50:05.993475Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "하이로컬 해킹, 내부 백업 파일 탈취…회원 메시지·비밀번호·페이팔 계정 정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210518",
+      "published": "2026-12-27T02:22:53Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 11월 해킹당한 굿닥, 12월 두번째 다크웹에 등장…해커 조직 EXFS Team “3.3GB 데이터 탈취” 주장",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210516",
+      "published": "2026-12-27T01:48:21Z"
+    },
+    {
+      "source": "boannews",
+      "title": "오리온, 협력사 소통 포털 해킹으로 개인정보 2440건 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148252",
+      "published": "2026-12-27T01:28:29Z"
+    },
+    {
+      "source": "boannews",
+      "title": "부산도시철도 앱 개인정보 유출 의심... 이름·전화번호 등 노출 가능성",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148251",
+      "published": "2026-12-27T01:26:26Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 24일 해킹당한 연세대, 다크웹 피해 명단에 등장…옵소프트 “420GB 데이터 탈취” 주장",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210515",
+      "published": "2026-12-27T00:35:45Z"
+    },
+    {
+      "source": "boannews",
+      "title": "호주 기업·기관 잇단 해킹... 정부 “공개된 공격 거의 모두 해외 범죄 조직 소행”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148190",
+      "published": "2026-12-27T00:32:09Z"
+    },
     {
       "source": "dailysecu",
       "title": "2027년 사이버보안 대전환…AI 자율성 통제·비인간 신원 보호·양자내성암호가 핵심",
@@ -56,24 +92,6 @@
       "published": "2026-12-26T09:07:00Z"
     },
     {
-      "source": "dailysecu",
-      "title": "중원대학교 학사시스템 해킹…주민등록번호·계좌번호·보호자 정보 유출 추정",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210502",
-      "published": "2026-12-26T09:03:57Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹에 악성 해외 IP 차단 요청",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210501",
-      "published": "2026-12-26T09:00:33Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[단독] 카카오 자회사 디케이테크인 또 해킹…스마트민원행정·마을방송 관리자 비밀번호 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210500",
-      "published": "2026-12-26T08:54:23Z"
-    },
-    {
       "source": "boannews",
       "title": "北 연계 해커, 사회공학 공격에 AI 활용... 4억달러 넘는 가상화폐 탈취했다",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148250",
@@ -126,24 +144,6 @@
       "title": "연세대, 두 달 만에 또 해킹 정황... 대표 홈페이지도 ‘먹통’",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148242",
       "published": "2026-12-25T06:01:53Z"
-    },
-    {
-      "source": "boannews",
-      "title": "인기 순위 올려 개발자 유혹... 악성 AI 에이전트 스킬 9000여 개, 윈도우 정보 탈취",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148164",
-      "published": "2026-12-25T05:30:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "서울대병원, 외부 결제 수탁업체 개인정보 유출 사고... 환자번호·카드정보 일부 유출",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148241",
-      "published": "2026-12-25T02:46:55Z"
-    },
-    {
-      "source": "boannews",
-      "title": "AI 자동화 공격에 당한 이반티 ITSM 클라우드, 복구 시점 아직 못 잡아",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148210",
-      "published": "2026-12-25T02:43:32Z"
     },
     {
       "source": "kisa",
