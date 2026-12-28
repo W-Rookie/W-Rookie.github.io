@@ -1,41 +1,131 @@
 {
-  "generated_at": "2026-12-27T20:41:28.002866Z",
+  "generated_at": "2026-12-28T06:41:59.319411Z",
   "articles": [
     {
-      "source": "dailysecu",
-      "title": "티맥스티베로·티맥스소프트 개인정보 유출 가능성…관계사 시스템 침해 여파 주목",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210531",
-      "published": "2026-12-27T13:48:31Z"
+      "source": "boannews",
+      "title": "AI 에이전트가 개인정보 침해하면?... “개발사·도입사 책임”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148271",
+      "published": "2026-12-28T05:58:25Z"
+    },
+    {
+      "source": "boannews",
+      "title": "교보증권, 외부 IP 비정상 접근으로 고객 857명 정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148280",
+      "published": "2026-12-28T05:41:13Z"
+    },
+    {
+      "source": "boannews",
+      "title": "금융보안원 2027년 조직개편, 침해조사 2팀·모의해킹 부서 승격",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148275",
+      "published": "2026-12-28T05:38:47Z"
     },
     {
       "source": "dailysecu",
-      "title": "티맥스소프트, 관계사 시스템 침해로 개인정보 유출 가능성…사번·비밀번호 등 5개 항목",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210530",
-      "published": "2026-12-27T13:04:42Z"
+      "title": "3분기 산업제어시스템 사이버 위협 증가...동아시아 전력 분야 집중 노출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210547",
+      "published": "2026-12-28T05:02:07Z"
+    },
+    {
+      "source": "boannews",
+      "title": "SGA솔루션즈, 대통령 표창 수상... 국가 사이버안보 강화 공로",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148274",
+      "published": "2026-12-28T05:00:11Z"
+    },
+    {
+      "source": "boannews",
+      "title": "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148265",
+      "published": "2026-12-28T05:00:00Z"
+    },
+    {
+      "source": "boannews",
+      "title": "랜섬웨어 인크랜섬, “GC녹십자 내부 문서 1.72TB 탈취” 주장",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148270",
+      "published": "2026-12-28T04:24:43Z"
+    },
+    {
+      "source": "boannews",
+      "title": "슈프리마, AI 얼굴인증 엔진 ‘iBeta PAD 레벨 2’ 시험 통과",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148261",
+      "published": "2026-12-28T04:16:27Z"
     },
     {
       "source": "dailysecu",
-      "title": "스펙트라 해킹 여파 교원웰스까지…카카오 상담 고객 개인정보 유출 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210529",
-      "published": "2026-12-27T12:55:38Z"
+      "title": "한국결제네트웍스 해킹…카드번호·유효기간 포함 거래정보 35만4537건 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210544",
+      "published": "2026-12-28T04:15:56Z"
+    },
+    {
+      "source": "boannews",
+      "title": "랜섬웨어 옵소프트 “연세대 구성원 361만건 기록 탈취했다” 주장",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148267",
+      "published": "2026-12-28T04:12:30Z"
+    },
+    {
+      "source": "boannews",
+      "title": "국제송금 웹사이트에 외부인 무단 접속... 일본 유초은행, 송금인·수취인 739명 정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148259",
+      "published": "2026-12-28T02:00:00Z"
     },
     {
       "source": "dailysecu",
-      "title": "[단독] 네이버·야놀자·여기어때 연계 숙박관리업체 스테이매니지먼트 해킹…예약정보 유출 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210528",
-      "published": "2026-12-27T11:26:45Z"
+      "title": "금융보안원, 침해사고 조사 2개 팀으로 확대…금융권 위협 대응·보안평가 분리",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210543",
+      "published": "2026-12-28T01:29:52Z"
     },
     {
       "source": "dailysecu",
-      "title": "개인정보보호 서비스 기업마저 해킹…지키다, 고객 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210527",
-      "published": "2026-12-27T10:32:42Z"
+      "title": "국제 학술지 ‘네이처’ 출판사, 사이버 사고로 논문 열람·투고 차질…이번 주부터 단계적 복구 전망",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210542",
+      "published": "2026-12-28T01:18:05Z"
     },
     {
       "source": "dailysecu",
-      "title": "플릿튠 해킹 불똥…푸드케어 고객 배송지·공동현관 출입정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210526",
-      "published": "2026-12-27T10:20:42Z"
+      "title": "SGA솔루션즈, 국가 사이버안보 강화 공로로 대통령표창 수상",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210541",
+      "published": "2026-12-28T00:34:09Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "티오리, 병원정보보안협회와 MOU 체결…AI 기반 의료기관 사이버보안 강화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210540",
+      "published": "2026-12-27T23:06:37Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "글로벌 커피 거래 플랫폼 티피카, 고객정보 2,101건 유출…계약 종료된 위탁업체에 개인정보 남아 있었다",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210539",
+      "published": "2026-12-27T21:33:54Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 게임사 웹젠, ‘뮤 모나크’ 이어 글로벌 ‘뮤 온라인’도 해킹…계정 아이디·이메일 유출 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210538",
+      "published": "2026-12-27T21:29:20Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "한국수산회 수산식품 수출지원 플랫폼 침해…28일간 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210537",
+      "published": "2026-12-27T21:21:03Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210536",
+      "published": "2026-12-27T21:19:36Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "서울전차 운영사 위라이드, 홈페이지 침해사고…6개월 전부터 비인가 파일 설치 흔적",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210535",
+      "published": "2026-12-27T21:17:06Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "블루칩스 기프트코인, 1년 넘게 세 차례 침해…회원 거래내역·매장 비밀키 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210534",
+      "published": "2026-12-27T21:15:16Z"
     },
     {
       "source": "boannews",
@@ -44,106 +134,16 @@
       "published": "2026-12-27T09:49:18Z"
     },
     {
-      "source": "dailysecu",
-      "title": "의료기기 기업 스카이랩스 해킹…환자 리포트 343건 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210525",
-      "published": "2026-12-27T09:20:59Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "일본 취리히생명, 고객·대리점 포털 침해…개인정보 최대 150만 건 유출 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210524",
-      "published": "2026-12-27T08:37:33Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "공격자, 탈취 의심 계정으로 AI 로그인 시도…메일 도메인 344곳 ‘인증 성공’ 기록",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210523",
-      "published": "2026-12-27T08:31:39Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "오리온 상생협력포털 해킹…주민등록번호·여권번호·계좌번호 등 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210522",
-      "published": "2026-12-27T07:55:46Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "웅진, 임직원 개인정보 유출 이어 ERP 고객지원 서버도 악성코드 감염",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210521",
-      "published": "2026-12-27T07:09:22Z"
-    },
-    {
       "source": "boannews",
       "title": "연세대, 해킹 정황 있더니 결국 개인정보 유출... 2달 새 또 유출사고",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148254",
       "published": "2026-12-27T07:01:14Z"
     },
     {
-      "source": "dailysecu",
-      "title": "레디스, 개발 시스템에서 노출된 인증정보로 무단 접속 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210520",
-      "published": "2026-12-27T06:59:50Z"
-    },
-    {
       "source": "boannews",
       "title": "美 보안업체 해킹에 토스 불똥... 임직원·제휴사 직원 개인정보 유출",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148253",
       "published": "2026-12-27T06:04:25Z"
-    },
-    {
-      "source": "boannews",
-      "title": "이메일 발송 창구가 뚫렸다... 피델리티인터내셔널 고객 정보 유출",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148218",
-      "published": "2026-12-27T04:35:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "오리온, 협력사 소통 포털 해킹으로 개인정보 2440건 유출",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148252",
-      "published": "2026-12-27T01:28:29Z"
-    },
-    {
-      "source": "boannews",
-      "title": "부산도시철도 앱 개인정보 유출 의심... 이름·전화번호 등 노출 가능성",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148251",
-      "published": "2026-12-27T01:26:26Z"
-    },
-    {
-      "source": "boannews",
-      "title": "호주 기업·기관 잇단 해킹... 정부 “공개된 공격 거의 모두 해외 범죄 조직 소행”",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148190",
-      "published": "2026-12-27T00:32:09Z"
-    },
-    {
-      "source": "boannews",
-      "title": "北 연계 해커, 사회공학 공격에 AI 활용... 4억달러 넘는 가상화폐 탈취했다",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148250",
-      "published": "2026-12-26T07:46:19Z"
-    },
-    {
-      "source": "boannews",
-      "title": "GIST AI 플랫폼 해킹... 회원 329명 개인정보 유출",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148249",
-      "published": "2026-12-26T06:10:12Z"
-    },
-    {
-      "source": "boannews",
-      "title": "美 국방부, ‘AI 사이버전’ 대비 본격화... 실시간 위협 탐지·대응 추진",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148248",
-      "published": "2026-12-26T04:04:09Z"
-    },
-    {
-      "source": "boannews",
-      "title": "일본골프협회 해킹... 선수 1만2400명 개인정보 유출",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148247",
-      "published": "2026-12-26T00:49:48Z"
-    },
-    {
-      "source": "boannews",
-      "title": "중원대학교, 외부 해킹으로 개인정보 유출 추정... 긴급 보안조치 착수",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148246",
-      "published": "2026-12-26T00:31:20Z"
     },
     {
       "source": "kisa",
