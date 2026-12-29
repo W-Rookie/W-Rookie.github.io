@@ -1,6 +1,72 @@
 {
-  "generated_at": "2026-12-28T19:05:33.782499Z",
+  "generated_at": "2026-12-29T02:59:01.459532Z",
   "articles": [
+    {
+      "source": "boannews",
+      "title": "국정원 “’해킹하는 AI‘ 확산... 국민 일상 위협한다”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148309",
+      "published": "2026-12-29T02:38:11Z"
+    },
+    {
+      "source": "boannews",
+      "title": "카카오클라우드 개인정보 유출... 접근 키·관리자 계정 탈취 정황도",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148307",
+      "published": "2026-12-29T02:10:45Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "국정원, 2027년 5대 사이버위협 전망…‘자율해킹 AI’ 확산·대규모 연쇄 피해 경고",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210580",
+      "published": "2026-12-29T02:02:33Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[이슈 체크] 카카오클라우드 기반 전북 공공기관 9곳 업무시스템 해킹...카카오클라우드 침해 정황 확인보다 6일 앞서 발생",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210579",
+      "published": "2026-12-29T01:54:44Z"
+    },
+    {
+      "source": "boannews",
+      "title": "‘콜센터 솔루션’ 기업 매트릭스클라우드 서버 해킹... 공급망 여파",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148301",
+      "published": "2026-12-29T01:13:31Z"
+    },
+    {
+      "source": "boannews",
+      "title": "GS25 교육 플랫폼 운영사 ‘겟스마트’ 해킹에 GS25 가맹점주 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148306",
+      "published": "2026-12-29T01:05:03Z"
+    },
+    {
+      "source": "boannews",
+      "title": "동원F&B 고객 전화번호 유출... ‘매트릭스 클라우드’ 해킹 탓",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148299",
+      "published": "2026-12-29T00:51:06Z"
+    },
+    {
+      "source": "kisa",
+      "title": "MongoDB 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73346",
+      "published": "2026-12-29"
+    },
+    {
+      "source": "dailysecu",
+      "title": "금융보안원, 금융권 AI 서비스 23개 보안 점검…AI 에이전트 공격 대응 강화",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210577",
+      "published": "2026-12-28T23:47:34Z"
+    },
+    {
+      "source": "boannews",
+      "title": "휴먼인텍, ‘인터섹 두바이 2027’ 참가... 장정맥 인증 기술 선보인다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148139",
+      "published": "2026-12-28T23:45:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "카카오클라우드 해킹…개인정보 유출, 관리자 계정 탈취·인증키 유출 정황",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210575",
+      "published": "2026-12-28T22:48:07Z"
+    },
     {
       "source": "dailysecu",
       "title": "세이브더칠드런 부모 교육 사이트 개인정보 유출…외부 무단 접근·파일 전송 정황 확인",
@@ -56,30 +122,6 @@
       "published": "2026-12-28T09:13:40Z"
     },
     {
-      "source": "dailysecu",
-      "title": "일본 카드사 크레디세존, 내부 시스템 로그 탈취…인증 토큰 등 5,919건 노출 우려",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210563",
-      "published": "2026-12-28T09:09:39Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "우분투 26.10에 포함된 예약 작업 도구 ‘아나크론’서 백도어 발견",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210562",
-      "published": "2026-12-28T09:04:55Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "미 올랜도헬스, AI 해킹 도구 ‘아르텍스’ 공격 통제 판단…전자의무기록 복구 계획 공개",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210561",
-      "published": "2026-12-28T09:02:54Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "일본무역진흥기구 해킹, 6,358개 기업 경영정보 유출…한국 진출 기업 87곳도 조사 참여",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210560",
-      "published": "2026-12-28T08:59:32Z"
-    },
-    {
       "source": "boannews",
       "title": "CU 점주·근무자 4만8000명 개인정보 유출",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148285",
@@ -110,42 +152,6 @@
       "published": "2026-12-28T05:58:25Z"
     },
     {
-      "source": "boannews",
-      "title": "교보증권, 외부 IP 비정상 접근으로 고객 857명 정보 유출",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148280",
-      "published": "2026-12-28T05:41:13Z"
-    },
-    {
-      "source": "boannews",
-      "title": "금융보안원 2027년 조직개편, 침해조사 2팀·모의해킹 부서 승격",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148275",
-      "published": "2026-12-28T05:38:47Z"
-    },
-    {
-      "source": "boannews",
-      "title": "SGA솔루션즈, 대통령 표창 수상... 국가 사이버안보 강화 공로",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148274",
-      "published": "2026-12-28T05:00:11Z"
-    },
-    {
-      "source": "boannews",
-      "title": "성탄절 전날 뚫린 협력사 시스템... 뉴질랜드 경찰, 일부 정보 유출 추정",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148265",
-      "published": "2026-12-28T05:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "랜섬웨어 인크랜섬, “GC녹십자 내부 문서 1.72TB 탈취” 주장",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148270",
-      "published": "2026-12-28T04:24:43Z"
-    },
-    {
-      "source": "boannews",
-      "title": "슈프리마, AI 얼굴인증 엔진 ‘iBeta PAD 레벨 2’ 시험 통과",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148261",
-      "published": "2026-12-28T04:16:27Z"
-    },
-    {
       "source": "kisa",
       "title": "연말연시·설 연휴 기간 사이버공격 대비 주의사항",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73345",
@@ -173,12 +179,6 @@
       "source": "kisa",
       "title": "F5 제품 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73340",
-      "published": "2026-12-21"
-    },
-    {
-      "source": "kisa",
-      "title": "Ascensio System 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73339",
       "published": "2026-12-21"
     }
   ]
