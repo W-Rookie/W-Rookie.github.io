@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-29T12:36:58.174269Z",
+  "generated_at": "2026-12-29T22:14:17.845225Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "[김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210592",
+      "published": "2026-12-29T16:31:49Z"
+    },
     {
       "source": "dailysecu",
       "title": "법무부 K-ETA·비자포털·하이코리아 잇단 해킹…외국인 개인정보 39만8000건 유출 추정",
@@ -150,12 +156,6 @@
       "title": "국세청, 국정원·행안부와 3중 보안관제 운영…AI 기반 정보보호체계 구축 추진",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210571",
       "published": "2026-12-28T10:23:15Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "TTA, AI 에이전트 해킹·권한 오남용 대응 국제표준화 추진",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210570",
-      "published": "2026-12-28T10:20:10Z"
     },
     {
       "source": "kisa",
