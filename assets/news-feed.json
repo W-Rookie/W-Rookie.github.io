@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-31T06:27:31.597074Z",
+  "generated_at": "2026-12-31T16:26:41.897459Z",
   "articles": [
+    {
+      "source": "boannews",
+      "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148383",
+      "published": "2026-12-31T09:37:30Z"
+    },
+    {
+      "source": "boannews",
+      "title": "소노인터내셔널 고객 정보 유출... 내부 설정 오류가 원인",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148382",
+      "published": "2026-12-31T09:19:06Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "KFC코리아 해킹…전·현직 임직원 급여·계좌번호·주민등록번호 일부 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210636",
+      "published": "2026-12-31T08:21:44Z"
+    },
+    {
+      "source": "boannews",
+      "title": "구글 이어 앤트로픽도 해킹 표적... 아모데이 CEO “내년 보안을 최우선으로”",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148381",
+      "published": "2026-12-31T08:00:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 구글 클라우드 국내 총판 에이클런 해킹…파트너사 정보 유출·포털 접속 전면 제한",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210635",
+      "published": "2026-12-31T07:27:54Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210634",
+      "published": "2026-12-31T07:18:11Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 세아그룹 보안 포털 해킹…계열사 임직원·퇴직자 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210633",
+      "published": "2026-12-31T07:10:52Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "데일리시큐, 2027년 CISO 조찬세미나 및 네트워킹 확대…각 분야 CISO, 정보보호부서장 초청 등록 진행",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210632",
+      "published": "2026-12-31T06:47:34Z"
+    },
+    {
+      "source": "boannews",
+      "title": "美 NSA, “P-256·DSA 등 조속히 PQC 전환해야”... AI 해킹 위협에 취약한 암호화 알고리즘 지목",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148380",
+      "published": "2026-12-31T06:20:00Z"
+    },
+    {
+      "source": "boannews",
+      "title": "트렐릭스·페이퍼컷·VM웨어 결함 실제 공격에 쓰였다... CISA, 8건 조치 기한 못박아",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148370",
+      "published": "2026-12-31T05:00:00Z"
+    },
     {
       "source": "boannews",
       "title": "티맥스티베로 DB 비인가 조회 여파로 티맥스소프트도 개인정보 유출 가능성… 발생 시점·공격 방식 일치",
@@ -44,6 +104,36 @@
       "published": "2026-12-31T00:00:47Z"
     },
     {
+      "source": "kisa",
+      "title": "Linux 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73356",
+      "published": "2026-12-31"
+    },
+    {
+      "source": "kisa",
+      "title": "Glibc 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73355",
+      "published": "2026-12-31"
+    },
+    {
+      "source": "kisa",
+      "title": "Langfuse 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73354",
+      "published": "2026-12-31"
+    },
+    {
+      "source": "kisa",
+      "title": "UniFi OS 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73353",
+      "published": "2026-12-31"
+    },
+    {
+      "source": "kisa",
+      "title": "Apache Perl 제품 보안 업데이트 권고",
+      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73352",
+      "published": "2026-12-31"
+    },
+    {
       "source": "dailysecu",
       "title": "농축수산물 거래 플랫폼 ‘비굿’ 해킹…거래처 계좌번호·계약정보·통장 사본 유출",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210625",
@@ -54,36 +144,6 @@
       "title": "동대문엽기떡볶이 웹서버 해킹…치명적 IIS 취약점 악용, 주민등록번호 유출 가능성",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210624",
       "published": "2026-12-30T23:40:28Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "웹젠 글로벌 게임 ‘썬 클래식’ 해킹…이용자 아이디·이메일 유출 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210623",
-      "published": "2026-12-30T23:38:54Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "노란우산 해킹 피해 확대…주민등록번호·여권번호·건강 상담정보까지 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210622",
-      "published": "2026-12-30T21:21:13Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "이탈리아 금융권 IT 위탁사 해킹…금융사 약 30곳 영향 추정, 전 고객 신분증 정보도 노출 우려",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210621",
-      "published": "2026-12-30T20:47:24Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "소닉월 원격접속 장비 인증 우회 결함 실제 악용…미 연방기관 조치 기한 12월 31일",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210620",
-      "published": "2026-12-30T20:43:47Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "개인정보위, 73개 기업·기관 시정조치 이행률 98.1%…SK텔레콤 유심 인증키 암호화 완료",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210619",
-      "published": "2026-12-30T20:37:44Z"
     },
     {
       "source": "boannews",
@@ -116,70 +176,10 @@
       "published": "2026-12-30T04:05:00Z"
     },
     {
-      "source": "boannews",
-      "title": "과기정통부, 인공지능기본법 대응 ‘고영향 AI 검·인증’ 안내서 배포",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148363",
-      "published": "2026-12-30T03:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "피지컬 AI 로봇 해킹 막는다... 안랩, ‘EPS for ROS’ 출시",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148364",
-      "published": "2026-12-30T02:43:42Z"
-    },
-    {
-      "source": "boannews",
-      "title": "세이퍼존, 우즈벡 사이버파크 입주사 등록... 현지 생산 거점 확보",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148358",
-      "published": "2026-12-30T02:17:50Z"
-    },
-    {
-      "source": "boannews",
-      "title": "한국공항보안, WA 품질인증 2년 연속 획득",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148355",
-      "published": "2026-12-30T02:11:40Z"
-    },
-    {
-      "source": "boannews",
-      "title": "시트릭스 기기 관리 클라우드 뚫려... 피해 고객 인증 정보·키 “모두 노출로 취급”",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148351",
-      "published": "2026-12-30T02:00:00Z"
-    },
-    {
       "source": "kisa",
       "title": "PgBouncer 제품 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73351",
       "published": "2026-12-30"
-    },
-    {
-      "source": "kisa",
-      "title": "Webmin 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73347",
-      "published": "2026-12-29"
-    },
-    {
-      "source": "kisa",
-      "title": "MongoDB 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73346",
-      "published": "2026-12-29"
-    },
-    {
-      "source": "kisa",
-      "title": "연말연시·설 연휴 기간 사이버공격 대비 주의사항",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73345",
-      "published": "2026-12-24"
-    },
-    {
-      "source": "kisa",
-      "title": "ServiceNow 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73344",
-      "published": "2026-12-24"
-    },
-    {
-      "source": "kisa",
-      "title": "VMware 제품 보안 업데이트 권고",
-      "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73343",
-      "published": "2026-12-22"
     }
   ]
 }
