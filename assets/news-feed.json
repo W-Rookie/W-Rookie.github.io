@@ -1,6 +1,66 @@
 {
-  "generated_at": "2026-12-30T22:08:13.932392Z",
+  "generated_at": "2026-12-31T06:27:31.597074Z",
   "articles": [
+    {
+      "source": "boannews",
+      "title": "티맥스티베로 DB 비인가 조회 여파로 티맥스소프트도 개인정보 유출 가능성… 발생 시점·공격 방식 일치",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148378",
+      "published": "2026-12-31T03:22:01Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "아이폰 정보탈취 악성코드 ‘P7’, 나이키·페이스북 로고에 공격 서버 주소 숨겨",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210631",
+      "published": "2026-12-31T01:28:07Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "아파치재단 공개 시연 서버 통해 내부 시스템 침입…백업·인증정보까지 접근",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210630",
+      "published": "2026-12-31T01:20:23Z"
+    },
+    {
+      "source": "boannews",
+      "title": "KG스틸, 외부 공격으로 사내 일부 시스템 개인정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148377",
+      "published": "2026-12-31T01:19:39Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "출입국 시스템 해킹으로 개인정보 39만8,000건 유출 추정…법무부, 320억 원 투입해 전면 재구축",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210628",
+      "published": "2026-12-31T00:10:08Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "토스 개인정보 유출 관련 美 보안기업 나이트폴 공식 입장 발표…싱가포르 금융 플랫폼도 피해",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210627",
+      "published": "2026-12-31T00:05:50Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "개인정보보호 인증 받은 RISS도 해킹…공공기관 개인정보 보호수준 평가 실효성 주목",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210626",
+      "published": "2026-12-31T00:00:47Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "농축수산물 거래 플랫폼 ‘비굿’ 해킹…거래처 계좌번호·계약정보·통장 사본 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210625",
+      "published": "2026-12-30T23:44:55Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "동대문엽기떡볶이 웹서버 해킹…치명적 IIS 취약점 악용, 주민등록번호 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210624",
+      "published": "2026-12-30T23:40:28Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "웹젠 글로벌 게임 ‘썬 클래식’ 해킹…이용자 아이디·이메일 유출 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210623",
+      "published": "2026-12-30T23:38:54Z"
+    },
     {
       "source": "dailysecu",
       "title": "노란우산 해킹 피해 확대…주민등록번호·여권번호·건강 상담정보까지 유출",
@@ -24,54 +84,6 @@
       "title": "개인정보위, 73개 기업·기관 시정조치 이행률 98.1%…SK텔레콤 유심 인증키 암호화 완료",
       "url": "https://www.dailysecu.com/news/articleView.html?idxno=210619",
       "published": "2026-12-30T20:37:44Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "연계정보 1,323만 건 유출 티빙…방미통위, 과태료 1,125만 원 부과",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210616",
-      "published": "2026-12-30T20:26:16Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "정부, 금융·통신·공공 핵심 시스템 3천여 개 보안점검…2027년 1월 보안 특화 AI 투입",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210614",
-      "published": "2026-12-30T20:18:52Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "대학 연쇄 해킹에 홍익대, 통합로그인 이중인증 전면 의무화…학생·교직원 모두 적용",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210613",
-      "published": "2026-12-30T20:06:47Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[분석] 잇따른 국내 해킹, 원인은 무엇인가…KISA가 분석한 랜섬웨어·정보유출 5대 침해 유형",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210612",
-      "published": "2026-12-30T20:03:11Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "이공계 취업교육 플랫폼 ‘렛유인’ 해킹…회원관리 기능 접근통제 미흡으로 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210611",
-      "published": "2026-12-30T19:55:37Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출…최대 13만4천여 명 추가 피해 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210610",
-      "published": "2026-12-30T18:50:22Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "글로벌 데이터 분석 플랫폼 ‘믹스패널’ 해킹…국내 웹·앱 서비스 개인정보 공급망 보안 비상",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210609",
-      "published": "2026-12-30T14:21:21Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "페이퍼컷 인쇄관리 서버서 취약점 연계 공격 확인…보안 결함 7건 긴급 수정",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210608",
-      "published": "2026-12-30T10:02:03Z"
     },
     {
       "source": "boannews",
@@ -132,18 +144,6 @@
       "title": "시트릭스 기기 관리 클라우드 뚫려... 피해 고객 인증 정보·키 “모두 노출로 취급”",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148351",
       "published": "2026-12-30T02:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "[배종찬의 보안 빅데이터] AI 해킹 공습에 AI 방패가 최선의 카드일까",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148362",
-      "published": "2026-12-30T01:54:38Z"
-    },
-    {
-      "source": "boannews",
-      "title": "일평균 악성 파일 52만2000개... 5년 연속 증가",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148341",
-      "published": "2026-12-30T01:29:01Z"
     },
     {
       "source": "kisa",
