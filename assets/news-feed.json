@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-31T16:26:41.897459Z",
+  "generated_at": "2027-01-01T01:25:19.987447Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "개발·배포 서버 해킹이 클라우드와 운영 서버 침해로 확산…KISA, 인증정보 탈취 공격 대응 방안 공개",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210645",
+      "published": "2027-01-01T00:55:47Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "정상적인 윈도우 기능 악용해 업무 서버 장악…KISA, DLL 기반 해킹 공격 대응 방안 공개",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210644",
+      "published": "2027-01-01T00:48:53Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "구글 이어 앤트로픽도 해킹 표적…CEO “AI 개발 늦추더라도 보안 강화”",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210643",
+      "published": "2027-01-01T00:42:10Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "VMware vCenter 취약점 실제 해킹에 악용…가상화 관리 서버 장악 위험",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210642",
+      "published": "2027-01-01T00:30:05Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "트렐릭스 보안관제 장비 치명적 취약점 3건 실제 악용…인증 없이 장비 통제권 탈취",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210641",
+      "published": "2027-01-01T00:25:49Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "파르나스호텔 개인정보 유출 항목 확대…객실 예약·결제·환불 내역까지",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210640",
+      "published": "2027-01-01T00:16:12Z"
+    },
     {
       "source": "boannews",
       "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
@@ -74,34 +110,10 @@
       "published": "2026-12-31T01:28:07Z"
     },
     {
-      "source": "dailysecu",
-      "title": "아파치재단 공개 시연 서버 통해 내부 시스템 침입…백업·인증정보까지 접근",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210630",
-      "published": "2026-12-31T01:20:23Z"
-    },
-    {
       "source": "boannews",
       "title": "KG스틸, 외부 공격으로 사내 일부 시스템 개인정보 유출",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148377",
       "published": "2026-12-31T01:19:39Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "출입국 시스템 해킹으로 개인정보 39만8,000건 유출 추정…법무부, 320억 원 투입해 전면 재구축",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210628",
-      "published": "2026-12-31T00:10:08Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "토스 개인정보 유출 관련 美 보안기업 나이트폴 공식 입장 발표…싱가포르 금융 플랫폼도 피해",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210627",
-      "published": "2026-12-31T00:05:50Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "개인정보보호 인증 받은 RISS도 해킹…공공기관 개인정보 보호수준 평가 실효성 주목",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210626",
-      "published": "2026-12-31T00:00:47Z"
     },
     {
       "source": "kisa",
@@ -132,18 +144,6 @@
       "title": "Apache Perl 제품 보안 업데이트 권고",
       "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73352",
       "published": "2026-12-31"
-    },
-    {
-      "source": "dailysecu",
-      "title": "농축수산물 거래 플랫폼 ‘비굿’ 해킹…거래처 계좌번호·계약정보·통장 사본 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210625",
-      "published": "2026-12-30T23:44:55Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "동대문엽기떡볶이 웹서버 해킹…치명적 IIS 취약점 악용, 주민등록번호 유출 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210624",
-      "published": "2026-12-30T23:40:28Z"
     },
     {
       "source": "boannews",
