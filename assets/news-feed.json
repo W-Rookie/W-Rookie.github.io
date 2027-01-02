@@ -1,6 +1,60 @@
 {
-  "generated_at": "2027-01-02T06:25:50.477042Z",
+  "generated_at": "2027-01-02T15:22:24.729729Z",
   "articles": [
+    {
+      "source": "boannews",
+      "title": "고려대, 교직원 주민번호·계좌번호 유출... 턴잇인 이어 연말 대학가 보안 ‘경고등’",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148393",
+      "published": "2027-01-02T13:31:02Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "[단독] 고려대 정보시스템 침해사고…교수·강사·직원 주민등록번호·계좌번호 등 개인정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210671",
+      "published": "2027-01-02T11:12:13Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "의료 플랫폼 모비닥 해킹…의료진 면허번호·휴대전화번호 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210670",
+      "published": "2027-01-02T09:20:44Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "SK텔레콤 T멤버십 제휴 서비스 운영업체 에스씨컴즈 침해…파트너사 정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210669",
+      "published": "2027-01-02T08:11:12Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "의료기기 쇼핑몰 메디칼데포 해킹…회원 근무처·생년월일·비밀번호 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210668",
+      "published": "2027-01-02T08:07:24Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "파스토로보틱스 두 차례 해킹 피해…물류 배송정보·고객 상담내역 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210667",
+      "published": "2027-01-02T08:01:31Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "도서출판 그린 해킹…회원·거래처 정보 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210666",
+      "published": "2027-01-02T07:54:54Z"
+    },
+    {
+      "source": "boannews",
+      "title": "리투아니아 전자정부 포털 해킹... 전체 인구 수준의 290만명·법인 정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148392",
+      "published": "2027-01-02T07:37:22Z"
+    },
+    {
+      "source": "boannews",
+      "title": "메가존소프트, 이용 내역서 발송 시스템 해킹으로 고객사 정산 담당자 정보 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148391",
+      "published": "2027-01-02T04:10:00Z"
+    },
     {
       "source": "dailysecu",
       "title": "세븐일렉 ‘헬스앤유’ 해킹…건강 측정 기록부터 AI 상담·탈퇴 회원 정보까지 유출",
@@ -44,28 +98,10 @@
       "published": "2027-01-02T01:18:55Z"
     },
     {
-      "source": "dailysecu",
-      "title": "폭스잇 관리 콘솔 침해…고객사 엔트라 앱에서 비인가 로그인 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210658",
-      "published": "2027-01-02T01:14:50Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "2,832명 정보 유출 서울시 통합건강증진사업지원단, 회원제 폐지…미사용 관리자 계정 악용 확인",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210657",
-      "published": "2027-01-02T01:06:22Z"
-    },
-    {
       "source": "boannews",
       "title": "경기도 장애인기회소득 1만5888명 개인정보 유출... 장애유형부터 계좌·건강정보까지 나갔다",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148388",
       "published": "2027-01-02T00:59:57Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "엔키화이트햇, AI 보안·사이버 방산·글로벌 시장 확대 본격화…전담 조직 개편",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210656",
-      "published": "2027-01-02T00:47:31Z"
     },
     {
       "source": "boannews",
@@ -98,24 +134,6 @@
       "published": "2027-01-01T04:54:12Z"
     },
     {
-      "source": "dailysecu",
-      "title": "[단독] 누적회원 124만 명 디지털 상품거래 플랫폼 ‘비단’ 해킹 정황…계좌·자산정보 유출 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210653",
-      "published": "2027-01-01T04:07:11Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "[단독] 웅진 해킹, 임직원 계정 비밀번호도 유출…31일 추가 확인 공식 공지",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210652",
-      "published": "2027-01-01T04:02:20Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "연세대, 31일 미래캠퍼스도 해킹 피해 공식 확인…주민등록번호·학적정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210651",
-      "published": "2027-01-01T03:56:00Z"
-    },
-    {
       "source": "boannews",
       "title": "LG CNS 추가 유출 가능성에다 볼보차코리아까지 뚫렸다... 연말 하루 새 기업·대학·공공 침해 공지 ‘줄줄이’",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148384",
@@ -126,24 +144,6 @@
       "title": "[배종찬의 보안 빅데이터] 생활가전까지 위협하는 자율해킹 AI의 습격",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148379",
       "published": "2027-01-01T01:20:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "KFC코리아, 그룹웨어 해킹으로 임직원 및 협력사 개인정보 유출",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148383",
-      "published": "2026-12-31T09:37:30Z"
-    },
-    {
-      "source": "boannews",
-      "title": "소노인터내셔널 고객 정보 유출... 내부 설정 오류가 원인",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148382",
-      "published": "2026-12-31T09:19:06Z"
-    },
-    {
-      "source": "boannews",
-      "title": "구글 이어 앤트로픽도 해킹 표적... 아모데이 CEO “내년 보안을 최우선으로”",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148381",
-      "published": "2026-12-31T08:00:00Z"
     },
     {
       "source": "kisa",
