@@ -1,6 +1,78 @@
 {
-  "generated_at": "2027-01-01T22:16:51.765417Z",
+  "generated_at": "2027-01-02T06:25:50.477042Z",
   "articles": [
+    {
+      "source": "dailysecu",
+      "title": "세븐일렉 ‘헬스앤유’ 해킹…건강 측정 기록부터 AI 상담·탈퇴 회원 정보까지 유출",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210665",
+      "published": "2027-01-02T03:09:03Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "이메일 발송 전문업체 처음소프트 해킹 여파...사랑의장기기증운동본부·액토즈소프트 개인정보 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210664",
+      "published": "2027-01-02T02:53:58Z"
+    },
+    {
+      "source": "boannews",
+      "title": "비단, 외부 불법 접근으로 개인정보 유출 가능성... ‘인증 토큰·거래 정보’ 포함",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148389",
+      "published": "2027-01-02T02:05:00Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "일본 자동차 제조사 마쓰다 인증 서버 침해…임직원·협력사 계정정보 최대 1만 831건 유출 가능성",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210662",
+      "published": "2027-01-02T01:33:09Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "미 버지니아주, 주정부 기관 겨냥한 사이버 공격에 비상사태 선포…주방위군 투입",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210661",
+      "published": "2027-01-02T01:28:10Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "프랑스 신분증·운전면허 행정 포털, 데이터 침해 확인 후 온라인 업무 중단",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210660",
+      "published": "2027-01-02T01:25:01Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "아이폰 취약점 공격 코드 공개 14시간 만에 실제 웹사이트서 포착…로그인 세션 노려",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210659",
+      "published": "2027-01-02T01:18:55Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "폭스잇 관리 콘솔 침해…고객사 엔트라 앱에서 비인가 로그인 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210658",
+      "published": "2027-01-02T01:14:50Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "2,832명 정보 유출 서울시 통합건강증진사업지원단, 회원제 폐지…미사용 관리자 계정 악용 확인",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210657",
+      "published": "2027-01-02T01:06:22Z"
+    },
+    {
+      "source": "boannews",
+      "title": "경기도 장애인기회소득 1만5888명 개인정보 유출... 장애유형부터 계좌·건강정보까지 나갔다",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148388",
+      "published": "2027-01-02T00:59:57Z"
+    },
+    {
+      "source": "dailysecu",
+      "title": "엔키화이트햇, AI 보안·사이버 방산·글로벌 시장 확대 본격화…전담 조직 개편",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210656",
+      "published": "2027-01-02T00:47:31Z"
+    },
+    {
+      "source": "boannews",
+      "title": "2027년 정보보호 공시 확대, 보안 수요 커지는데... 인력 공백·경력 편중 해법은?",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148387",
+      "published": "2027-01-02T00:28:20Z"
+    },
     {
       "source": "boannews",
       "title": "서울대 구글 메일도 뚫렸다... 유지보수 업체 침해로 전체 사용자 목록 유출",
@@ -44,70 +116,16 @@
       "published": "2027-01-01T03:56:00Z"
     },
     {
-      "source": "dailysecu",
-      "title": "[2027 사이버보안 정책 총정리] 기업 CEO 책임 강화…정보보호 공시 확대부터 AI 국가방어체계까지",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210650",
-      "published": "2027-01-01T03:07:15Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "소노인터내셔널 개인정보 유출…고객 이름·호텔 투숙 기록·차량번호 등 노출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210649",
-      "published": "2027-01-01T02:49:49Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "hy 전자서명 시스템 해킹…임직원·프레시 매니저 약 24,000명 개인정보 유출",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210648",
-      "published": "2027-01-01T02:42:30Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "볼보자동차코리아 딜러관리시스템 해킹…고객 개인정보 유출 가능성",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210647",
-      "published": "2027-01-01T02:32:20Z"
-    },
-    {
       "source": "boannews",
       "title": "LG CNS 추가 유출 가능성에다 볼보차코리아까지 뚫렸다... 연말 하루 새 기업·대학·공공 침해 공지 ‘줄줄이’",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148384",
       "published": "2027-01-01T02:27:42Z"
     },
     {
-      "source": "dailysecu",
-      "title": "서울대 구글 메일 이용자 개인정보 유출…유지보수 업체 에쓰비씨테크놀러지 해킹 여파",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210646",
-      "published": "2027-01-01T02:22:15Z"
-    },
-    {
       "source": "boannews",
       "title": "[배종찬의 보안 빅데이터] 생활가전까지 위협하는 자율해킹 AI의 습격",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148379",
       "published": "2027-01-01T01:20:00Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "개발·배포 서버 해킹이 클라우드와 운영 서버 침해로 확산…KISA, 인증정보 탈취 공격 대응 방안 공개",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210645",
-      "published": "2027-01-01T00:55:47Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "정상적인 윈도우 기능 악용해 업무 서버 장악…KISA, DLL 기반 해킹 공격 대응 방안 공개",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210644",
-      "published": "2027-01-01T00:48:53Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "구글 이어 앤트로픽도 해킹 표적…CEO “AI 개발 늦추더라도 보안 강화”",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210643",
-      "published": "2027-01-01T00:42:10Z"
-    },
-    {
-      "source": "dailysecu",
-      "title": "VMware vCenter 취약점 실제 해킹에 악용…가상화 관리 서버 장악 위험",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210642",
-      "published": "2027-01-01T00:30:05Z"
     },
     {
       "source": "boannews",
@@ -126,24 +144,6 @@
       "title": "구글 이어 앤트로픽도 해킹 표적... 아모데이 CEO “내년 보안을 최우선으로”",
       "url": "https://www.boannews.com/news/articleView.html?idxno=148381",
       "published": "2026-12-31T08:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "美 NSA, “P-256·DSA 등 조속히 PQC 전환해야”... AI 해킹 위협에 취약한 암호화 알고리즘 지목",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148380",
-      "published": "2026-12-31T06:20:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "트렐릭스·페이퍼컷·VM웨어 결함 실제 공격에 쓰였다... CISA, 8건 조치 기한 못박아",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148370",
-      "published": "2026-12-31T05:00:00Z"
-    },
-    {
-      "source": "boannews",
-      "title": "티맥스티베로 DB 비인가 조회 여파로 티맥스소프트도 개인정보 유출 가능성… 발생 시점·공격 방식 일치",
-      "url": "https://www.boannews.com/news/articleView.html?idxno=148378",
-      "published": "2026-12-31T03:22:01Z"
     },
     {
       "source": "kisa",
